@@ -1,0 +1,46 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dk/logo-slider",
+	"title": "Logo Slider (DK)",
+	"category": "dk-blocks",
+	"icon": "block-default",
+	"description": "Text neben Bild. Zwei Spalten, auf Mobil gestapelt.",
+	"keywords": [
+		"text",
+		"bild",
+		"image",
+		"medien"
+	],
+	"textdomain": "dk-theme",
+	"attributes": {
+		"message": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"html": false,
+		"anchor": true,
+		"color": {
+			"text": true,
+			"background": true,
+			"link": false
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

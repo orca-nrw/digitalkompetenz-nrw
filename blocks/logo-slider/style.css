@@ -1,0 +1,7 @@
+/*
+ * Front end AND editor ("style" in block.json).
+ * Reference theme.json tokens, never literal colours or sizes.
+ */
+.dk-logo-slider {
+	margin: 0;
+}
