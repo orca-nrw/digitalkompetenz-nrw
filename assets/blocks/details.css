@@ -1,0 +1,37 @@
+.wp-block-details {
+	border-top: 1px solid var(--wp--preset--color--contrast);
+}
+
+.wp-block-details summary {
+	cursor: pointer;
+	font-family: var(--wp--preset--font-family--serif);
+	font-size: var(--wp--preset--font-size--medium);
+	font-weight: 600;
+	list-style: none;
+	padding-inline-end: 2rem;
+	position: relative;
+}
+
+.wp-block-details summary::-webkit-details-marker {
+	display: none;
+}
+
+.wp-block-details summary::after {
+	content: "+";
+	font-family: var(--wp--preset--font-family--sans);
+	font-weight: 400;
+	inset-inline-end: 0;
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	transition: transform 150ms ease;
+}
+
+.wp-block-details[open] summary::after {
+	content: "–";
+}
+
+.wp-block-details summary:focus-visible {
+	outline: 2px solid var(--wp--preset--color--primary);
+	outline-offset: 4px;
+}

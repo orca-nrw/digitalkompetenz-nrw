@@ -1,0 +1,13 @@
+.wp-block-quote {
+	border-inline-start: 3px solid var(--wp--preset--color--primary);
+	padding-inline-start: var(--wp--preset--spacing--30);
+}
+
+.wp-block-quote cite {
+	display: block;
+	font-family: var(--wp--preset--font-family--sans);
+	font-size: var(--wp--preset--font-size--small);
+	font-style: normal;
+	margin-top: var(--wp--preset--spacing--20);
+	opacity: 0.75;
+}

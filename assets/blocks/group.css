@@ -1,0 +1,4 @@
+.wp-block-group.dk-card {
+	border: 1px solid var(--wp--preset--color--surface);
+	border-radius: 0.375rem;
+}

@@ -1,0 +1,11 @@
+.wp-block-column.dk-card {
+	border: 1px solid var(--wp--preset--color--surface);
+	border-radius: 0.375rem;
+	transition: border-color 150ms ease;
+}
+
+@media (min-width: 782px) {
+	.wp-block-column.dk-card:hover {
+		border-color: var(--wp--preset--color--primary);
+	}
+}

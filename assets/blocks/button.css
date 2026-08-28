@@ -1,0 +1,12 @@
+.wp-block-button__link {
+	transition: background-color 150ms ease, color 150ms ease;
+}
+
+.wp-block-button.is-style-outline > .wp-block-button__link {
+	border-width: 2px;
+}
+
+.wp-block-button__link:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+}
