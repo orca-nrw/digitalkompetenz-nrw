@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dk/starter",
+	"title": "Starter (DK)",
+	"category": "dk-blocks",
+	"icon": "block-default",
+	"description": "Leeres Grundgerüst zum Kopieren. Ein Attribut, ein Textfeld, sonst nichts.",
+	"keywords": [ "starter", "vorlage", "gerüst" ],
+	"textdomain": "dk-theme",
+
+	"attributes": {
+		"message": {
+			"type": "string",
+			"default": ""
+		}
+	},
+
+	"supports": {
+		"align": [ "wide", "full" ],
+		"html": false,
+		"anchor": true,
+		"color": { "text": true, "background": true, "link": false },
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true }
+	},
+
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}
