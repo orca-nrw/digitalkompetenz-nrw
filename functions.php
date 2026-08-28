@@ -287,3 +287,56 @@ function dk_theme_mark_current_language_option( $content, $block ) {
 	);
 }
 add_filter( 'render_block', 'dk_theme_mark_current_language_option', 10, 2 );
+
+function dk_theme_enqueue_editor_variations() {
+	$icons = array(
+		'dk-theme/hero'               => 'cover-image',
+		'dk-theme/cta'                => 'megaphone',
+		'dk-theme/digitalcheck-cta'   => 'external',
+		'dk-theme/logowall'           => 'screenoptions',
+		'dk-theme/project-partners'   => 'groups',
+		'dk-theme/about-project'      => 'info-outline',
+		'dk-theme/ai-disclosure'      => 'shield',
+		'dk-theme/audience-tabs'      => 'table-row-before',
+		'dk-theme/section-faq'        => 'editor-help',
+		'dk-theme/section-features'   => 'grid-view',
+		'dk-theme/section-media-text' => 'align-pull-left',
+		'dk-theme/teasers'            => 'columns',
+		'dk-theme/three-steps'        => 'editor-ol',
+	);
+
+	$sections = array();
+
+	foreach ( WP_Block_Patterns_Registry::get_instance()->get_all_registered() as $pattern ) {
+		if ( empty( $pattern['categories'] ) || ! in_array( 'dk-sections', $pattern['categories'], true ) ) {
+			continue;
+		}
+
+		$sections[] = array(
+			'slug'        => $pattern['name'],
+			'title'       => $pattern['title'],
+			'description' => $pattern['description'] ?? '',
+			'keywords'    => $pattern['keywords'] ?? array(),
+			'icon'        => $icons[ $pattern['name'] ] ?? 'layout',
+		);
+	}
+
+	wp_enqueue_script(
+		'dk-theme-editor-variations',
+		get_theme_file_uri( 'assets/editor-variations.js' ),
+		array( 'wp-blocks', 'wp-i18n' ),
+		DK_THEME_VERSION,
+		true
+	);
+	wp_add_inline_script( 'dk-theme-editor-variations', 'window.dkThemeSections = ' . wp_json_encode( $sections ) . ';', 'before' );
+}
+add_action( 'enqueue_block_editor_assets', 'dk_theme_enqueue_editor_variations' );
+
+function dk_theme_allow_pattern_block_in_inserter( $args, $name ) {
+	if ( 'core/pattern' === $name ) {
+		$args['supports']['inserter'] = true;
+	}
+
+	return $args;
+}
+add_filter( 'register_block_type_args', 'dk_theme_allow_pattern_block_in_inserter', 10, 2 );
