@@ -1,13 +1,16 @@
 /*
 Theme Name: DK Theme
-Description: Block theme for the Digitalkompetenz.nrw landing page.
+Theme URI: https://github.com/orca-nrw/digitalkompetenz-nrw
+Author: Aram
+Author URI: https://uandi.com
+Description: Reference implementation of the Digitalkompetenz.nrw landing page as a standalone block theme. Design tokens in theme.json, sections as patterns, one interactive block. No build step.
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.0
 Requires PHP: 8.1
 Version: 0.1.0
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: dk-theme
 GitHub Theme URI: orca-nrw/digitalkompetenz-nrw
-Tags: block-theme, full-site-editing
+Tags: block-theme, full-site-editing, one-column, wide-blocks
 */
