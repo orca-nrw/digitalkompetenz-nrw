@@ -4,20 +4,19 @@ Block theme for the Digitalkompetenz.nrw landing page. The repository root is th
 
 ## Deploying the theme
 
-Two options, both without a build step.
+The theme is delivered as a ZIP and uploaded through the WordPress admin. No server access, no plugin.
 
-**A — WordPress pulls from GitHub** (Git Updater, WP Pusher or similar): point the plugin at `orca-nrw/digitalkompetenz-nrw`, branch `main`. The `GitHub Theme URI` header in `style.css` is already set. Updates are triggered from the WordPress admin.
+Build the ZIP from a tagged commit:
 
-**B — Volume mount:** clone the repository next to your `docker-compose.yml` and add one volume to the `wordpress` service:
-
-```yaml
-volumes:
-  - ./digitalkompetenz-nrw:/var/www/html/wp-content/themes/dk-theme
+```bash
+git archive --format=zip --prefix=dk-theme/ -o dk-theme-$(grep -m1 '^Version:' style.css | awk '{print $2}').zip HEAD
 ```
 
-Updates: `git pull` inside the cloned directory.
+Development files (`docker-compose.yml`, `README.md`, `.git*`) are excluded via `.gitattributes`.
 
-In both cases, activate **DK Theme** under Design → Themes. Make sure `/var/www/html` (or at least `wp-content`) is a persistent volume so uploads and plugins survive container recreation.
+Install or update on the target instance: Design → Themes → **Theme hochladen** → select the ZIP → Installieren. For an update WordPress compares versions and offers **Ersetzen**; the `Version:` header in `style.css` must be higher than the installed one, so bump it for every release.
+
+Activate once under Design → Themes → **DK Theme**. The theme lives in `wp-content/themes/dk-theme`; make sure `wp-content` is a persistent volume so it survives container recreation.
 
 ## Local development
 
