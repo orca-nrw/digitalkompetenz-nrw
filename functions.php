@@ -1,0 +1,224 @@
+<?php
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+define( 'DK_THEME_VERSION', wp_get_theme( 'dk-theme' )->get( 'Version' ) );
+define( 'DK_THEME_SYNCED_PATTERN_OPTION', 'dk_theme_testimonial_pattern_id' );
+
+function dk_theme_setup() {
+	add_theme_support( 'editor-styles' );
+	add_theme_support( 'wp-block-styles' );
+	add_theme_support( 'responsive-embeds' );
+	add_theme_support( 'html5', array( 'style', 'script' ) );
+	add_editor_style( array( 'assets/editor.css', 'assets/dk.css' ) );
+	load_theme_textdomain( 'dk-theme', get_template_directory() . '/languages' );
+}
+add_action( 'after_setup_theme', 'dk_theme_setup' );
+
+function dk_theme_register_pattern_category() {
+	register_block_pattern_category(
+		'dk-sections',
+		array(
+			'label'       => __( 'DK Sektionen', 'dk-theme' ),
+			'description' => __( 'Ganzflächige Sektionen aus dem DK Theme.', 'dk-theme' ),
+		)
+	);
+}
+add_action( 'init', 'dk_theme_register_pattern_category', 9 );
+
+function dk_theme_block_categories( $categories ) {
+	array_unshift(
+		$categories,
+		array(
+			'slug'  => 'dk-blocks',
+			'title' => __( 'DK Blöcke', 'dk-theme' ),
+			'icon'  => null,
+		)
+	);
+
+	return $categories;
+}
+add_filter( 'block_categories_all', 'dk_theme_block_categories' );
+
+function dk_theme_enqueue_block_styles() {
+	$blocks = array(
+		'core/details' => 'details',
+		'core/button'  => 'button',
+		'core/columns' => 'columns',
+		'core/quote'   => 'quote',
+		'core/group'   => 'group',
+	);
+
+	foreach ( $blocks as $block_name => $file ) {
+		$relative = 'assets/blocks/' . $file . '.css';
+
+		if ( ! file_exists( get_theme_file_path( $relative ) ) ) {
+			continue;
+		}
+
+		wp_enqueue_block_style(
+			$block_name,
+			array(
+				'handle' => 'dk-theme-' . $file,
+				'src'    => get_theme_file_uri( $relative ),
+				'path'   => get_theme_file_path( $relative ),
+				'ver'    => DK_THEME_VERSION,
+			)
+		);
+	}
+}
+add_action( 'init', 'dk_theme_enqueue_block_styles' );
+
+function dk_theme_install_site_logo() {
+	if ( get_theme_mod( 'custom_logo' ) ) {
+		return;
+	}
+
+	$source = get_theme_file_path( 'assets/images/logo-dknrw.png' );
+
+	if ( ! file_exists( $source ) ) {
+		return;
+	}
+
+	require_once ABSPATH . 'wp-admin/includes/file.php';
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+
+	$uploads = wp_upload_dir();
+
+	if ( ! empty( $uploads['error'] ) ) {
+		return;
+	}
+
+	$target = trailingslashit( $uploads['path'] ) . 'dk-logo.png';
+
+	if ( ! file_exists( $target ) && ! copy( $source, $target ) ) {
+		return;
+	}
+
+	$attachment_id = wp_insert_attachment(
+		array(
+			'post_mime_type' => 'image/png',
+			'post_title'     => __( 'Digitalkompetenz.nrw Logo', 'dk-theme' ),
+			'post_status'    => 'inherit',
+		),
+		$target,
+		0,
+		true
+	);
+
+	if ( is_wp_error( $attachment_id ) ) {
+		return;
+	}
+
+	wp_update_attachment_metadata( $attachment_id, wp_generate_attachment_metadata( $attachment_id, $target ) );
+	update_post_meta( $attachment_id, '_wp_attachment_image_alt', __( 'Digitalkompetenz.nrw', 'dk-theme' ) );
+	set_theme_mod( 'custom_logo', $attachment_id );
+}
+add_action( 'after_switch_theme', 'dk_theme_install_site_logo' );
+
+function dk_theme_enqueue_styles() {
+	wp_enqueue_style(
+		'dk-theme',
+		get_theme_file_uri( 'assets/dk.css' ),
+		array(),
+		DK_THEME_VERSION
+	);
+}
+add_action( 'wp_enqueue_scripts', 'dk_theme_enqueue_styles' );
+
+function dk_theme_register_button_styles() {
+	$styles = array(
+		'light'         => __( 'Hell (auf dunklem Grund)', 'dk-theme' ),
+		'outline-light' => __( 'Umriss hell (auf dunklem Grund)', 'dk-theme' ),
+		'arrow'         => __( 'Mit Pfeil', 'dk-theme' ),
+	);
+
+	foreach ( $styles as $name => $label ) {
+		register_block_style( 'core/button', array( 'name' => $name, 'label' => $label ) );
+	}
+}
+add_action( 'init', 'dk_theme_register_button_styles' );
+
+function dk_theme_register_blocks() {
+	foreach ( glob( get_theme_file_path( 'blocks/*' ), GLOB_ONLYDIR ) as $dir ) {
+		if ( file_exists( $dir . '/block.json' ) ) {
+			register_block_type( $dir );
+		}
+	}
+}
+add_action( 'init', 'dk_theme_register_blocks' );
+
+function dk_theme_synced_pattern_content() {
+	return '<!-- wp:group {"metadata":{"name":"Testimonial"},"className":"dk-card","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40","right":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|20"}},"backgroundColor":"base","layout":{"type":"constrained"}} -->
+<div class="wp-block-group dk-card has-base-background-color has-background" style="padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)">
+<!-- wp:paragraph {"metadata":{"name":"Zitat","bindings":{"content":{"source":"core/pattern-overrides"}}},"style":{"typography":{"fontStyle":"italic","fontWeight":"400"}},"fontSize":"large","fontFamily":"serif"} -->
+<p class="has-serif-font-family has-large-font-size" style="font-style:italic;font-weight:400">„Hier steht das Zitat. Überschreibe diesen Text pro Instanz.“</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"metadata":{"name":"Name","bindings":{"content":{"source":"core/pattern-overrides"}}},"level":3,"style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}}},"fontSize":"medium"} -->
+<h3 class="wp-block-heading has-medium-font-size" style="margin-top:var(--wp--preset--spacing--30)">Vorname Nachname</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"metadata":{"name":"Rolle","bindings":{"content":{"source":"core/pattern-overrides"}}},"textColor":"primary","fontSize":"small"} -->
+<p class="has-primary-color has-text-color has-small-font-size">Rolle, Firma</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->';
+}
+
+function dk_theme_register_synced_pattern() {
+	$stored_id = (int) get_option( DK_THEME_SYNCED_PATTERN_OPTION, 0 );
+
+	if ( $stored_id > 0 ) {
+		$stored = get_post( $stored_id );
+
+		if ( $stored instanceof WP_Post && 'wp_block' === $stored->post_type && 'trash' !== $stored->post_status ) {
+			return;
+		}
+	}
+
+	$existing = get_posts(
+		array(
+			'post_type'        => 'wp_block',
+			'name'             => 'dk-testimonial',
+			'post_status'      => array( 'publish', 'draft' ),
+			'numberposts'      => 1,
+			'suppress_filters' => false,
+		)
+	);
+
+	if ( ! empty( $existing ) ) {
+		update_option( DK_THEME_SYNCED_PATTERN_OPTION, (int) $existing[0]->ID );
+		return;
+	}
+
+	$pattern_id = wp_insert_post(
+		array(
+			'post_type'    => 'wp_block',
+			'post_status'  => 'publish',
+			'post_title'   => __( 'Testimonial (Overrides)', 'dk-theme' ),
+			'post_name'    => 'dk-testimonial',
+			'post_content' => dk_theme_synced_pattern_content(),
+		),
+		true
+	);
+
+	if ( is_wp_error( $pattern_id ) ) {
+		return;
+	}
+
+	$term = term_exists( 'dk-sections', 'wp_pattern_category' );
+
+	if ( ! $term ) {
+		$term = wp_insert_term( __( 'DK Sektionen', 'dk-theme' ), 'wp_pattern_category', array( 'slug' => 'dk-sections' ) );
+	}
+
+	if ( ! is_wp_error( $term ) ) {
+		wp_set_object_terms( $pattern_id, (int) $term['term_id'], 'wp_pattern_category' );
+	}
+
+	update_option( DK_THEME_SYNCED_PATTERN_OPTION, (int) $pattern_id );
+}
+add_action( 'init', 'dk_theme_register_synced_pattern', 11 );
