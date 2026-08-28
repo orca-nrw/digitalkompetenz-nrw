@@ -1,0 +1,38 @@
+.dk-text-and-image {
+	align-items: center;
+	display: grid;
+	gap: var(--wp--preset--spacing--50);
+	grid-template-columns: 1fr 1fr;
+}
+
+.dk-text-and-image.is-media-right .dk-text-and-image__media {
+	order: 2;
+}
+
+.dk-text-and-image__media {
+	margin: 0;
+}
+
+.dk-text-and-image__image {
+	display: block;
+	height: auto;
+	max-width: 100%;
+}
+
+.dk-text-and-image__body > :first-child {
+	margin-top: 0;
+}
+
+.dk-text-and-image__body > :last-child {
+	margin-bottom: 0;
+}
+
+@media (max-width: 781px) {
+	.dk-text-and-image {
+		grid-template-columns: 1fr;
+	}
+
+	.dk-text-and-image.is-media-right .dk-text-and-image__media {
+		order: 0;
+	}
+}
