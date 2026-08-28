@@ -1,0 +1,87 @@
+.dk-tabs:not(.is-ready) .dk-tabs__list {
+	display: none;
+}
+
+.dk-tabs:not(.is-ready) .dk-tabs__panel + .dk-tabs__panel {
+	margin-top: var(--wp--preset--spacing--30);
+}
+
+.dk-tabs__list {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 2px;
+	width: fit-content;
+	max-width: calc(100% - 2 * var(--wp--preset--spacing--30));
+	margin-inline: auto;
+	padding: 6px;
+	background: var(--wp--preset--color--base);
+	border-radius: var(--dk-radius-pill, 100px);
+}
+
+.dk-tabs__tab {
+	appearance: none;
+	margin: 0;
+	border: 0;
+	cursor: pointer;
+	background: transparent;
+	color: var(--wp--preset--color--contrast);
+	font-family: inherit;
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 400;
+	line-height: 1.2;
+	padding: 12px 26px;
+	border-radius: var(--dk-radius-pill, 100px);
+	transition: background-color 120ms ease, color 120ms ease;
+}
+
+.dk-tabs__tab:hover {
+	background: rgb(0 93 159 / 10%);
+}
+
+.dk-tabs__tab.is-active,
+.dk-tabs__tab[aria-selected="true"] {
+	background: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--base);
+	font-weight: 700;
+	box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+}
+
+.dk-tabs__tab:focus-visible {
+	outline: 3px solid var(--wp--preset--color--contrast);
+	outline-offset: 2px;
+}
+
+.dk-tabs__panel[hidden] {
+	display: none;
+}
+
+.dk-tabs__panel:focus-visible {
+	outline: 3px solid var(--wp--preset--color--base);
+	outline-offset: -6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.dk-tabs__tab {
+		transition: none;
+	}
+}
+
+.dk-tabs__tab-short {
+	display: none;
+}
+
+@media (max-width: 599px) {
+	.dk-tabs__tab {
+		padding: 10px 12px;
+		font-size: var(--wp--preset--font-size--x-small);
+	}
+
+	.dk-tabs__tab-long {
+		display: none;
+	}
+
+	.dk-tabs__tab-short {
+		display: inline;
+	}
+}
