@@ -1,0 +1,7 @@
+.env
+Makefile
+notes/
+wireframes/
+theme.local/
+.DS_Store
+*.log
