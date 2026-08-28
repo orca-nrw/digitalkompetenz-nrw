@@ -3,9 +3,236 @@
 	"version": 3,
 	"settings": {
 		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": true,
 		"layout": {
-			"contentSize": "760px",
-			"wideSize": "1200px"
+			"contentSize": "88.3125rem",
+			"wideSize": "88.3125rem"
+		},
+		"color": {
+			"custom": false,
+			"customDuotone": false,
+			"customGradient": false,
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"palette": [
+				{ "slug": "base",        "name": "Weiß",         "color": "#ffffff" },
+				{ "slug": "contrast",    "name": "Schwarz",      "color": "#363634" },
+				{ "slug": "primary",     "name": "Blau",         "color": "#005d9f" },
+				{ "slug": "cyan",        "name": "Cyan",         "color": "#1ab8ec" },
+				{ "slug": "green",       "name": "Grün",         "color": "#009342" },
+				{ "slug": "yellow",      "name": "Gelb",         "color": "#f9b122" },
+				{ "slug": "red",         "name": "Rot",          "color": "#de3027" },
+				{ "slug": "pink",        "name": "Pink",         "color": "#e6346b" },
+				{ "slug": "pink-soft",   "name": "Pink hell",    "color": "#e65a85" },
+				{ "slug": "grey",        "name": "Grau",         "color": "#797a7d" },
+				{ "slug": "surface",     "name": "Fläche hell",  "color": "#e6e6e6" }
+			]
+		},
+		"typography": {
+			"fluid": true,
+			"customFontSize": false,
+			"defaultFontSizes": false,
+			"writingMode": true,
+			"fontFamilies": [
+				{
+					"slug": "sans",
+					"name": "Barlow",
+					"fontFamily": "Barlow, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Barlow",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+							"src": [ "file:./assets/fonts/barlow-regular-latin.woff2" ]
+						},
+						{
+							"fontFamily": "Barlow",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"fontDisplay": "swap",
+							"unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF",
+							"src": [ "file:./assets/fonts/barlow-regular-latin-ext.woff2" ]
+						},
+						{
+							"fontFamily": "Barlow",
+							"fontStyle": "normal",
+							"fontWeight": "500",
+							"fontDisplay": "swap",
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+							"src": [ "file:./assets/fonts/barlow-medium-latin.woff2" ]
+						},
+						{
+							"fontFamily": "Barlow",
+							"fontStyle": "normal",
+							"fontWeight": "500",
+							"fontDisplay": "swap",
+							"unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF",
+							"src": [ "file:./assets/fonts/barlow-medium-latin-ext.woff2" ]
+						},
+						{
+							"fontFamily": "Barlow",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"fontDisplay": "swap",
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+							"src": [ "file:./assets/fonts/barlow-bold-latin.woff2" ]
+						},
+						{
+							"fontFamily": "Barlow",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"fontDisplay": "swap",
+							"unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF",
+							"src": [ "file:./assets/fonts/barlow-bold-latin-ext.woff2" ]
+						},
+						{
+							"fontFamily": "Barlow",
+							"fontStyle": "normal",
+							"fontWeight": "800",
+							"fontDisplay": "swap",
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+							"src": [ "file:./assets/fonts/barlow-extrabold-latin.woff2" ]
+						},
+						{
+							"fontFamily": "Barlow",
+							"fontStyle": "normal",
+							"fontWeight": "800",
+							"fontDisplay": "swap",
+							"unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF",
+							"src": [ "file:./assets/fonts/barlow-extrabold-latin-ext.woff2" ]
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{ "slug": "x-small",   "name": "XS (16)",  "size": "1rem",       "fluid": false },
+				{ "slug": "small",     "name": "S (18)",   "size": "1.125rem",   "fluid": false },
+				{ "slug": "medium",    "name": "M (20)",   "size": "1.25rem",    "fluid": { "min": "1rem",      "max": "1.25rem" } },
+				{ "slug": "large",     "name": "L (24)",   "size": "1.5rem",     "fluid": { "min": "1.375rem",  "max": "1.5rem" } },
+				{ "slug": "x-large",   "name": "XL (32)",  "size": "2rem",       "fluid": { "min": "1.375rem",  "max": "2rem" } },
+				{ "slug": "xx-large",  "name": "2XL (42)", "size": "2.625rem",   "fluid": { "min": "1.5rem",    "max": "2.625rem" } },
+				{ "slug": "xxx-large", "name": "3XL (64)", "size": "4rem",       "fluid": { "min": "2.25rem",   "max": "4rem" } }
+			]
+		},
+		"spacing": {
+			"customSpacingSize": false,
+			"defaultSpacingSizes": false,
+			"units": [ "rem", "px", "%", "vh", "vw" ],
+			"spacingSizes": [
+				{ "slug": "20", "name": "1 XS",  "size": "0.75rem" },
+				{ "slug": "30", "name": "2 S",   "size": "1.25rem" },
+				{ "slug": "40", "name": "3 M",   "size": "1.5rem" },
+				{ "slug": "50", "name": "4 L",   "size": "2.5rem" },
+				{ "slug": "60", "name": "5 XL",  "size": "clamp(2.5rem, 5vw, 3.75rem)" },
+				{ "slug": "70", "name": "6 2XL", "size": "clamp(3rem, 7vw, 5.125rem)" },
+				{ "slug": "80", "name": "7 3XL", "size": "clamp(3.5rem, 9vw, 7.5rem)" }
+			]
+		},
+		"border": { "color": true, "radius": true, "style": true, "width": true },
+		"dimensions": { "minHeight": true },
+		"blocks": {
+			"core/button": {
+				"border": { "radius": true },
+				"typography": { "customFontSize": false }
+			}
+		},
+		"custom": {
+			"radius": {
+				"button": "10px",
+				"card": "24px",
+				"media": "40px",
+				"pill": "100px"
+			},
+			"lineHeight": {
+				"body": "1.6",
+				"tight": "1.1"
+			}
 		}
-	}
+	},
+	"styles": {
+		"css": "a:where(:not(.wp-element-button)){text-underline-offset:0.18em}:where(body){-webkit-font-smoothing:antialiased;hyphens:auto}:where(h1,h2,h3,h4,h5,h6,.wp-element-button,.dk-tabs__tab){hyphens:manual;overflow-wrap:break-word}:where(.wp-site-blocks)>*{margin-block:0}",
+		"color": {
+			"background": "var:preset|color|base",
+			"text": "var:preset|color|contrast"
+		},
+		"typography": {
+			"fontFamily": "var:preset|font-family|sans",
+			"fontSize": "var:preset|font-size|medium",
+			"fontWeight": "400",
+			"lineHeight": "1.6"
+		},
+		"spacing": {
+			"padding": {
+				"top": "0",
+				"bottom": "0",
+				"left": "clamp(1.5625rem, 6vw, 9.875rem)",
+				"right": "clamp(1.5625rem, 6vw, 9.875rem)"
+			},
+			"blockGap": "var:preset|spacing|40"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|sans",
+					"fontWeight": "700",
+					"lineHeight": "1.1"
+				}
+			},
+			"h1": { "typography": { "fontSize": "var:preset|font-size|xxx-large" } },
+			"h2": { "typography": { "fontSize": "var:preset|font-size|xx-large" } },
+			"h3": { "typography": { "fontSize": "var:preset|font-size|x-large" } },
+			"h4": { "typography": { "fontSize": "var:preset|font-size|large" } },
+			"link": {
+				"color": { "text": "var:preset|color|primary" },
+				"typography": { "textDecoration": "underline" },
+				":hover": { "typography": { "textDecoration": "none" } }
+			},
+			"button": {
+				"color": {
+					"background": "var:preset|color|contrast",
+					"text": "var:preset|color|base"
+				},
+				"border": { "radius": "10px" },
+				"spacing": {
+					"padding": { "top": "16px", "bottom": "16px", "left": "30px", "right": "30px" }
+				},
+				"typography": {
+					"fontSize": "var:preset|font-size|small",
+					"fontWeight": "800",
+					"lineHeight": "1.2",
+					"textDecoration": "none"
+				},
+				":hover": { "color": { "background": "var:preset|color|primary" } },
+				":focus": { "color": { "background": "var:preset|color|primary" } }
+			}
+		},
+		"blocks": {
+			"core/site-logo": {
+				"spacing": { "margin": { "top": "0", "bottom": "0" } }
+			},
+			"core/navigation": {
+				"typography": {
+					"fontSize": "var:preset|font-size|medium",
+					"fontWeight": "500",
+					"letterSpacing": "0.025em"
+				},
+				"elements": {
+					"link": {
+						"color": { "text": "var:preset|color|contrast" },
+						"typography": { "textDecoration": "none" },
+						":hover": { "typography": { "textDecoration": "underline" } }
+					}
+				}
+			},
+			"core/separator": { "color": { "text": "var:preset|color|surface" } },
+			"core/image": { "border": { "radius": "0" } }
+		}
+	},
+	"templateParts": [
+		{ "name": "header", "title": "Header", "area": "header" },
+		{ "name": "footer", "title": "Footer", "area": "footer" }
+	]
 }
