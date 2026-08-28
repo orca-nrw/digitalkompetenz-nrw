@@ -1,0 +1,18 @@
+/*
+ * Editor-only styles for dk/tab.
+ *
+ * The child block owns the styling of its own editing affordances rather than
+ * inheriting them from the parent's stylesheet — so a block directory stays
+ * self-contained and can be copied or deleted as one unit.
+ */
+.dk-tab--editing > .dk-tab__label {
+	border-bottom: 3px solid var(--wp--preset--color--primary);
+	display: inline-block;
+	font-size: var(--wp--preset--font-size--large);
+	font-weight: 700;
+	padding-bottom: var(--wp--preset--spacing--20);
+}
+
+.dk-tab--editing > .dk-tab__content {
+	padding-top: var(--wp--preset--spacing--30);
+}
