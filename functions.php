@@ -222,3 +222,68 @@ function dk_theme_register_synced_pattern() {
 	update_option( DK_THEME_SYNCED_PATTERN_OPTION, (int) $pattern_id );
 }
 add_action( 'init', 'dk_theme_register_synced_pattern', 11 );
+
+function dk_theme_localize_navigation( $parsed_block ) {
+	if ( 'core/navigation' !== $parsed_block['blockName'] || ! function_exists( 'pll_current_language' ) ) {
+		return $parsed_block;
+	}
+
+	$lang = pll_current_language();
+
+	if ( ! $lang ) {
+		return $parsed_block;
+	}
+
+	$ref = isset( $parsed_block['attrs']['ref'] ) ? (int) $parsed_block['attrs']['ref'] : 0;
+
+	if ( $ref ) {
+		$translated = pll_get_post( $ref, $lang );
+
+		if ( $translated ) {
+			$parsed_block['attrs']['ref'] = $translated;
+		}
+
+		return $parsed_block;
+	}
+
+	$is_footer = str_contains( $parsed_block['attrs']['className'] ?? '', 'dk-footer__links' );
+	$menus     = get_posts(
+		array(
+			'post_type'   => 'wp_navigation',
+			'post_status' => 'publish',
+			'numberposts' => -1,
+			'orderby'     => 'ID',
+			'order'       => 'ASC',
+			'lang'        => $lang,
+		)
+	);
+
+	foreach ( $menus as $menu ) {
+		if ( $is_footer === str_starts_with( $menu->post_name, 'footer' ) ) {
+			$parsed_block['attrs']['ref'] = $menu->ID;
+			break;
+		}
+	}
+
+	return $parsed_block;
+}
+add_filter( 'render_block_data', 'dk_theme_localize_navigation' );
+
+function dk_theme_mark_current_language_option( $content, $block ) {
+	if ( 'polylang/language-switcher' !== $block['blockName'] || str_contains( $content, 'selected' ) || ! function_exists( 'pll_current_language' ) ) {
+		return $content;
+	}
+
+	$locale = pll_current_language( 'locale' );
+
+	if ( ! $locale ) {
+		return $content;
+	}
+
+	return str_replace(
+		'lang="' . str_replace( '_', '-', $locale ) . '"',
+		'lang="' . str_replace( '_', '-', $locale ) . '" selected',
+		$content
+	);
+}
+add_filter( 'render_block', 'dk_theme_mark_current_language_option', 10, 2 );
