@@ -1,0 +1,23 @@
+.dk-lesezeit {
+	align-items: center;
+	display: flex;
+	gap: var(--wp--preset--spacing--20);
+	margin: 0;
+}
+
+.dk-lesezeit__icon {
+	font-size: 1.1em;
+	line-height: 1;
+}
+
+.dk-lesezeit__text {
+	font-variant-numeric: tabular-nums;
+}
+
+.dk-lesezeit.aligncenter {
+	justify-content: center;
+}
+
+.dk-lesezeit.alignright {
+	justify-content: flex-end;
+}

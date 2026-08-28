@@ -1,0 +1,59 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dk/lesezeit",
+	"title": "Lesezeit",
+	"category": "dk-blocks",
+	"icon": "clock",
+	"description": "Zeigt die geschätzte Lesezeit des aktuellen Beitrags, berechnet beim Rendern.",
+	"keywords": [
+		"lesezeit",
+		"reading time",
+		"dauer"
+	],
+	"textdomain": "dk-theme",
+	"usesContext": [
+		"postId"
+	],
+	"attributes": {
+		"wordsPerMinute": {
+			"type": "number",
+			"default": 200
+		},
+		"showIcon": {
+			"type": "boolean",
+			"default": true
+		},
+		"prefix": {
+			"type": "string",
+			"default": "ca."
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [
+			"left",
+			"center",
+			"right"
+		],
+		"color": {
+			"text": true,
+			"background": true,
+			"link": false
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true,
+			"__experimentalFontStyle": true,
+			"__experimentalFontWeight": true
+		},
+		"interactivity": false
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}
