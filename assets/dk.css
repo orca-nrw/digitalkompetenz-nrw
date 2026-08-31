@@ -820,7 +820,8 @@
 }
 
 .dk-footer__social .wp-block-social-links {
-	font-size: 32px;
+	gap: 22px;
+	font-size: 38px;
 }
 
 .dk-footer .dk-footer__links .dk-menu__list {
@@ -864,6 +865,7 @@
 	}
 
 	.dk-footer .wp-block-social-links {
+		gap: 18px;
 		font-size: 32px;
 	}
 
