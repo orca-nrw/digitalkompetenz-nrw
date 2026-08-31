@@ -28,7 +28,7 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:navigation {"className":"dk-footer__links","overlayMenu":"never","ariaLabel":"<?php echo esc_attr__( 'Footer', 'dk-theme' ); ?>","layout":{"type":"flex","flexWrap":"wrap"},"style":{"spacing":{"blockGap":"30px"}}} /-->
+<!-- wp:dk/menu {"location":"footer","className":"dk-footer__links"} /-->
 
 </div>
 <!-- /wp:group -->
