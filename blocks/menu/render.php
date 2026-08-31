@@ -30,6 +30,19 @@ $dk_labels = array(
 	'footer'  => __( 'Footer', 'dk-theme' ),
 );
 
+if ( $dk_is_primary ) {
+	wp_interactivity_state(
+		'dk/menu',
+		array(
+			'toggleLabel' => __( 'Menü öffnen', 'dk-theme' ),
+			'labels'      => array(
+				'open'  => __( 'Menü öffnen', 'dk-theme' ),
+				'close' => __( 'Menü schließen', 'dk-theme' ),
+			),
+		)
+	);
+}
+
 $dk_wrapper = get_block_wrapper_attributes(
 	array(
 		'class' => 'dk-menu dk-menu--' . $dk_location,
