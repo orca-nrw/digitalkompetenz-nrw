@@ -32,6 +32,10 @@ $dk_steps = array(
 <!-- wp:group {"align":"full","className":"dk-steps","style":{"spacing":{"padding":{"top":"var:preset|spacing|70","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull dk-steps" style="padding-top:var(--wp--preset--spacing--70);padding-bottom:var(--wp--preset--spacing--60)">
 
+	<!-- wp:heading {"level":2,"className":"screen-reader-text"} -->
+	<h2 class="wp-block-heading screen-reader-text"><?php echo esc_html__( 'So funktioniert Digitalkompetenz.nrw', 'dk-theme' ); ?></h2>
+	<!-- /wp:heading -->
+
 	<!-- wp:group {"className":"dk-steps__grid","layout":{"type":"default"}} -->
 	<div class="wp-block-group dk-steps__grid">
 
