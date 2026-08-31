@@ -1,0 +1,1007 @@
+# Copyright (C) 2026 Aram
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: DK Theme 0.7.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/dk-theme\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-31T09:14:36+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: dk-theme\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "DK Theme"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/orca-nrw/digitalkompetenz-nrw"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Reference implementation of the Digitalkompetenz.nrw landing page as a standalone block theme. Design tokens in theme.json, sections as patterns, one interactive block. No build step."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Aram"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://uandi.com"
+msgstr ""
+
+#: blocks/lesezeit/render.php:22
+#, php-format
+msgid "%d Min. Lesezeit"
+msgid_plural "%d Min. Lesezeit"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/menu/render.php:29
+#: functions.php:19
+msgid "Hauptnavigation"
+msgstr ""
+
+#: blocks/menu/render.php:30
+#: functions.php:20
+msgid "Footer"
+msgstr ""
+
+#: blocks/tabs/render.php:17
+#, php-format
+msgid "Tab %d"
+msgstr ""
+
+#: functions.php:30
+#: functions.php:221
+msgid "DK Sektionen"
+msgstr ""
+
+#: functions.php:31
+msgid "Ganzflächige Sektionen aus dem DK Theme."
+msgstr ""
+
+#: functions.php:42
+msgid "DK Blöcke"
+msgstr ""
+
+#: functions.php:109
+msgid "Digitalkompetenz.nrw Logo"
+msgstr ""
+
+#: functions.php:122
+msgid "Digitalkompetenz.nrw"
+msgstr ""
+
+#: functions.php:139
+msgid "Hell (auf dunklem Grund)"
+msgstr ""
+
+#: functions.php:140
+msgid "Umriss hell (auf dunklem Grund)"
+msgstr ""
+
+#: functions.php:141
+msgid "Mit Pfeil"
+msgstr ""
+
+#: functions.php:207
+msgid "Testimonial (Overrides)"
+msgstr ""
+
+#: functions.php:336
+#: functions.php:338
+msgid "Menü öffnen"
+msgstr ""
+
+#: functions.php:339
+msgid "Menü schließen"
+msgstr ""
+
+#: patterns/about-project.php
+msgctxt "Pattern title"
+msgid "Über das Projekt + Förderer"
+msgstr ""
+
+#: patterns/about-project.php
+msgctxt "Pattern description"
+msgid "Grey band with the project statement on the left and the funding note plus two funder logos on the right."
+msgstr ""
+
+#: patterns/about-project.php:14
+msgid "Logo Digitale Hochschule NRW"
+msgstr ""
+
+#: patterns/about-project.php:18
+msgid "Logo Ministerium für Kultur und Wissenschaft des Landes Nordrhein-Westfalen"
+msgstr ""
+
+#: patterns/about-project.php:32
+msgid "Die zentrale Anlaufstelle für digitale Kompetenzen an Hochschulen in NRW."
+msgstr ""
+
+#: patterns/about-project.php:36
+msgid "Digitalkompetenz.nrw ist die zentrale Anlaufstelle für alle, die an Hochschulen in NRW arbeiten, lehren, forschen und studieren. Wissenschaftsbasiert, praxisnah, auf Ihren Stand."
+msgstr ""
+
+#: patterns/about-project.php:42
+msgid "Mehr über das Projekt"
+msgstr ""
+
+#: patterns/about-project.php:56
+#, php-format
+msgid "Digitalkompetenz.nrw wurde durch das %1$s gefördert und durch die %2$s empfohlen."
+msgstr ""
+
+#: patterns/about-project.php:57
+msgid "Ministerium für Kultur und Wissenschaft des Landes Nordrhein-Westfalen (MKW NRW)"
+msgstr ""
+
+#: patterns/about-project.php:58
+msgid "Digitale Hochschule NRW"
+msgstr ""
+
+#: patterns/ai-disclosure.php
+msgctxt "Pattern title"
+msgid "Kennzeichnung KI-generierter Inhalte"
+msgstr ""
+
+#: patterns/ai-disclosure.php
+msgctxt "Pattern description"
+msgid "Narrow band below the footer disclosing that some illustrations are AI-generated."
+msgstr ""
+
+#: patterns/ai-disclosure.php:24
+msgid "Einzelne Abbildungen sind KI-generiert."
+msgstr ""
+
+#: patterns/audience-tabs.php
+msgctxt "Pattern title"
+msgid "Zielgruppen (Pill-Toggle)"
+msgstr ""
+
+#: patterns/audience-tabs.php
+msgctxt "Pattern description"
+msgid "Media card with a segmented pill control that switches between the three audience panels."
+msgstr ""
+
+#: patterns/audience-tabs.php:13
+msgid "Für Studierende"
+msgstr ""
+
+#: patterns/audience-tabs.php:14
+msgid "Studierende"
+msgstr ""
+
+#: patterns/audience-tabs.php:17
+#: patterns/audience-tabs.php:26
+#: patterns/audience-tabs.php:35
+#: patterns/section-media-text.php:27
+msgid "Digitale Kompetenzen sichtbar machen"
+msgstr ""
+
+#: patterns/audience-tabs.php:18
+#: patterns/section-media-text.php:31
+msgid "Sie nutzen täglich digitale Tools. Aber welche digitalen Kompetenzen zählen wirklich im Job und bei Bewerbungen?"
+msgstr ""
+
+#: patterns/audience-tabs.php:19
+msgid "Digitalkompetenz.nrw zeigt Ihnen konkret, wo Sie stark sind, und liefert passende Angebote direkt für Ihre Situation. Praxisnah, niedrigschwellig und direkt im Studium anwendbar."
+msgstr ""
+
+#: patterns/audience-tabs.php:22
+msgid "Für Lehrende und Forschende"
+msgstr ""
+
+#: patterns/audience-tabs.php:23
+msgid "Lehrende"
+msgstr ""
+
+#: patterns/audience-tabs.php:27
+msgid "Lehre und Forschung verändern sich digital. Welche Kompetenzen brauchen Sie dafür konkret?"
+msgstr ""
+
+#: patterns/audience-tabs.php:28
+msgid "Digitalkompetenz.nrw zeigt Ihnen konkret, wo Sie stark sind, und liefert passende Angebote direkt für Ihre Situation. Wissenschaftsbasiert, praxisnah, auf Ihren Stand."
+msgstr ""
+
+#: patterns/audience-tabs.php:31
+msgid "Für Verwaltung"
+msgstr ""
+
+#: patterns/audience-tabs.php:32
+msgid "Verwaltung"
+msgstr ""
+
+#: patterns/audience-tabs.php:36
+msgid "Verwaltungsprozesse an Hochschulen werden digitaler. Wo stehen Sie dabei?"
+msgstr ""
+
+#: patterns/audience-tabs.php:37
+msgid "Digitalkompetenz.nrw zeigt Ihnen konkret, wo Sie stark sind, und liefert passende Angebote direkt für Ihre Situation. Praxisnah, niedrigschwellig und direkt im Arbeitsalltag anwendbar."
+msgstr ""
+
+#: patterns/audience-tabs.php:45
+msgid "Angebote für Ihre Zielgruppe"
+msgstr ""
+
+#: patterns/audience-tabs.php:51
+msgid "Zielgruppen"
+msgstr ""
+
+#: patterns/cta.php
+msgctxt "Pattern title"
+msgid "CTA-Banner"
+msgstr ""
+
+#: patterns/cta.php
+msgctxt "Pattern description"
+msgid "Full-bleed closing banner over a photo with a centred heading, lead and the two primary calls to action."
+msgstr ""
+
+#: patterns/cta.php:20
+#: patterns/hero.php:21
+msgid "Digital weiterkommen"
+msgstr ""
+
+#: patterns/cta.php:24
+msgid "Digitalkompetenz.nrw ist Ihr persönlicher Einstieg in digitale Weiterbildung rund um die Hochschule. Kostenlos, praxisnah, direkt anwendbar."
+msgstr ""
+
+#: patterns/cta.php:30
+#: patterns/hero.php:31
+#: patterns/teasers.php:18
+msgid "Kompetenz-Check starten"
+msgstr ""
+
+#: patterns/cta.php:34
+#: patterns/hero.php:35
+msgid "Zum Weiterbildungskatalog"
+msgstr ""
+
+#: patterns/digitalcheck-cta.php
+msgctxt "Pattern title"
+msgid "DigitalCheck.nrw Hinweis"
+msgstr ""
+
+#: patterns/digitalcheck-cta.php
+msgctxt "Pattern description"
+msgid "White card inside the grey band pointing to the sister offering DigitalCheck.nrw."
+msgstr ""
+
+#: patterns/digitalcheck-cta.php:20
+msgid "Logo DigitalCheck NRW — Digital weiterwissen."
+msgstr ""
+
+#: patterns/digitalcheck-cta.php:27
+msgid "Sie möchten Ihre digitalen Kompetenzen außerhalb des Hochschulkontextes testen?"
+msgstr ""
+
+#: patterns/digitalcheck-cta.php:31
+#, php-format
+msgid "Dann schauen Sie beim %s vorbei."
+msgstr ""
+
+#: patterns/digitalcheck-cta.php:40
+msgid "Zum DigitalCheck"
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer.php:18
+msgid "Folge uns auf"
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern title"
+msgid "Hero"
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern description"
+msgid "Full-bleed intro with headline, lead and the two primary calls to action."
+msgstr ""
+
+#: patterns/hero.php:25
+msgid "Ein Angebot speziell für Hochschulen in NRW."
+msgstr ""
+
+#: patterns/hero.php:44
+msgid "Hinweis: Einzelne Abbildungen sind KI-generiert."
+msgstr ""
+
+#: patterns/logowall.php
+msgctxt "Pattern title"
+msgid "Logowall — Initiative von"
+msgstr ""
+
+#: patterns/logowall.php
+msgctxt "Pattern description"
+msgid "Heading plus a row of white logo cards for the initiating institutions."
+msgstr ""
+
+#: patterns/logowall.php:14
+msgid "Logo Universität Bonn"
+msgstr ""
+
+#: patterns/logowall.php:18
+msgid "Logo Technology Arts Sciences TH Köln"
+msgstr ""
+
+#: patterns/logowall.php:22
+msgid "Logo Hochschule Niederrhein University of Applied Sciences"
+msgstr ""
+
+#: patterns/logowall.php:26
+msgid "Logo CLS Center für Lehr- und Lernservices, RWTH Aachen University"
+msgstr ""
+
+#: patterns/logowall.php:34
+msgid "Digitalkompetenz.nrw ist eine Initiative von"
+msgstr ""
+
+#: patterns/no-results.php
+msgctxt "Pattern title"
+msgid "Keine Ergebnisse"
+msgstr ""
+
+#: patterns/no-results.php:9
+msgid "Keine Inhalte gefunden."
+msgstr ""
+
+#: patterns/project-partners.php
+msgctxt "Pattern title"
+msgid "Weitere Projektpartner"
+msgstr ""
+
+#: patterns/project-partners.php
+msgctxt "Pattern description"
+msgid "Single inline row listing further project partners next to a short label."
+msgstr ""
+
+#: patterns/project-partners.php:20
+msgid "Weitere Projektpartner:"
+msgstr ""
+
+#: patterns/project-partners.php:24
+msgid "Logo ORCA.nrw"
+msgstr ""
+
+#: patterns/section-faq.php
+msgctxt "Pattern title"
+msgid "Section: FAQ (gesperrte Struktur)"
+msgstr ""
+
+#: patterns/section-faq.php
+msgctxt "Pattern description"
+msgid "FAQ accordion whose structure is locked while all text stays editable."
+msgstr ""
+
+#: patterns/section-faq.php:16
+msgid "Häufige Fragen"
+msgstr ""
+
+#: patterns/section-faq.php:22
+msgid "Warum ein Blocktheme und kein Child-Theme?"
+msgstr ""
+
+#: patterns/section-faq.php:23
+msgid "Ein eigenständiges Blocktheme zeigt die vollständige Anatomie: theme.json, templates/, parts/ und patterns/. Bei einem Child-Theme erbt man das meiste und sieht nicht, woher es kommt."
+msgstr ""
+
+#: patterns/section-faq.php:26
+msgid "Wo ändere ich eine Farbe?"
+msgstr ""
+
+#: patterns/section-faq.php:27
+msgid "In theme.json unter settings.color.palette. Weil custom colors deaktiviert sind, wirkt die Änderung überall dort, wo der Token verwendet wird — und niemand kann daneben einen Hex-Wert setzen."
+msgstr ""
+
+#: patterns/section-faq.php:30
+msgid "Warum kann ich in dieser Sektion nichts verschieben?"
+msgstr ""
+
+#: patterns/section-faq.php:31
+msgid "Die Gruppe verwendet templateLock: contentOnly. Texte lassen sich bearbeiten, die Struktur nicht. Administratoren können die Sperre über das Blockmenü aufheben."
+msgstr ""
+
+#: patterns/section-faq.php:39
+#, php-format
+msgid "Frage %d"
+msgstr ""
+
+#: patterns/section-faq.php:41
+#, php-format
+msgid "Antwort %d"
+msgstr ""
+
+#: patterns/section-faq.php:52
+msgid "Noch offene Fragen? Schreib uns."
+msgstr ""
+
+#: patterns/section-features.php
+msgctxt "Pattern title"
+msgid "Section: Features"
+msgstr ""
+
+#: patterns/section-features.php
+msgctxt "Pattern description"
+msgid "Three-column feature grid on a full-width group."
+msgstr ""
+
+#: patterns/section-features.php:15
+msgid "Drei Bausteine"
+msgstr ""
+
+#: patterns/section-features.php:25
+msgid "theme.json"
+msgstr ""
+
+#: patterns/section-features.php:26
+msgid "Design-Tokens an einem Ort: Farben, Abstände, Schriftgrößen. Erzeugt CSS-Custom-Properties und füllt die Editor-UI."
+msgstr ""
+
+#: patterns/section-features.php:29
+msgid "Patterns"
+msgstr ""
+
+#: patterns/section-features.php:30
+msgid "Fertige Sektionen als PHP-Dateien. Werden beim Einfügen kopiert — kein Template-Zwang, aber wiederverwendbar."
+msgstr ""
+
+#: patterns/section-features.php:33
+msgid "Templates"
+msgstr ""
+
+#: patterns/section-features.php:34
+msgid "HTML-Dateien mit Blockmarkup. Bestimmen, welche Bereiche eine Seite hat und wo Header und Footer sitzen."
+msgstr ""
+
+#: patterns/section-media-text.php
+msgctxt "Pattern title"
+msgid "Section: Medien und Text"
+msgstr ""
+
+#: patterns/section-media-text.php
+msgctxt "Pattern description"
+msgid "Bild links, Überschrift und Fließtext rechts. Stapelt auf Mobil."
+msgstr ""
+
+#: patterns/section-media-text.php:35
+msgid "Digitalkompetenz.NRW zeigt Ihnen konkret, wo Sie stark sind, und liefert passende Angebote direkt für Ihre Situation. Praxisnah, niedrigschwellig und direkt im Studium anwendbar."
+msgstr ""
+
+#: patterns/teasers.php
+msgctxt "Pattern title"
+msgid "Teaser-Paar"
+msgstr ""
+
+#: patterns/teasers.php
+msgctxt "Pattern description"
+msgid "Two side-by-side teasers, each an illustration next to a heading, paragraph and button."
+msgstr ""
+
+#: patterns/teasers.php:15
+msgid "Roboter-Maskottchen mit einem Tablet, auf dem eine Checkliste zu sehen ist."
+msgstr ""
+
+#: patterns/teasers.php:16
+msgid "Kompetenz-Check"
+msgstr ""
+
+#: patterns/teasers.php:17
+msgid "In rund 10 Minuten ein ehrliches Bild Ihrer digitalen Kompetenzen, differenziert nach Themenbereichen. Auf Augenhöhe, mit Fokus auf Ihre Stärken und Entwicklungspotential."
+msgstr ""
+
+#: patterns/teasers.php:24
+msgid "Roboter-Maskottchen mit Doktorhut."
+msgstr ""
+
+#: patterns/teasers.php:25
+msgid "Weiterbildungsangebote"
+msgstr ""
+
+#: patterns/teasers.php:26
+msgid "Hunderte Angebote aus NRW und darüber hinaus, gefiltert auf das, was zu Ihrem Ergebnis und Ihrem Hochschulkontext passt."
+msgstr ""
+
+#: patterns/teasers.php:27
+msgid "Angebote entdecken"
+msgstr ""
+
+#: patterns/teasers.php:36
+msgid "Unsere Angebote"
+msgstr ""
+
+#: patterns/three-steps.php
+msgctxt "Pattern title"
+msgid "Drei Schritte"
+msgstr ""
+
+#: patterns/three-steps.php
+msgctxt "Pattern description"
+msgid "Three equal columns, each an illustration, an arrow-prefixed title and a short paragraph."
+msgstr ""
+
+#: patterns/three-steps.php:14
+msgid "Person zeigt auf ein Diagramm mit dem Kompetenz-Score."
+msgstr ""
+
+#: patterns/three-steps.php:15
+msgid "Einschätzen"
+msgstr ""
+
+#: patterns/three-steps.php:16
+msgid "10 Minuten. Keine richtigen oder falschen Antworten. Am Ende ein ehrliches Bild Ihrer digitalen Kompetenzen."
+msgstr ""
+
+#: patterns/three-steps.php:20
+msgid "Person vor einer Auswertung mit den vier stärksten Kompetenzen."
+msgstr ""
+
+#: patterns/three-steps.php:21
+msgid "Verstehen"
+msgstr ""
+
+#: patterns/three-steps.php:22
+msgid "Sie sehen sofort, wo Ihre Stärken liegen und wo gezieltes Weiterlernen Sinn ergibt."
+msgstr ""
+
+#: patterns/three-steps.php:26
+msgid "Person geht mit einem Notebook unter dem Arm nach vorne."
+msgstr ""
+
+#: patterns/three-steps.php:27
+msgid "Weiterkommen"
+msgstr ""
+
+#: patterns/three-steps.php:28
+msgid "Passende Angebote aus dem Katalog, direkt auf Ihren Stand zugeschnitten. Kein Grundlagenkurs, den Sie längst kennen."
+msgstr ""
+
+#: patterns/three-steps.php:36
+msgid "So funktioniert Digitalkompetenz.nrw"
+msgstr ""
+
+#: assets/editor-variations.js:24
+#: assets/editor-variations.js:32
+msgid "Logo-Karte"
+msgstr ""
+
+#: assets/editor-variations.js:25
+msgid "Weiße Karte mit einem Logo, für die Logowall."
+msgstr ""
+
+#: blocks/lesezeit/index.js:39
+#: blocks/lesezeit/index.js:79
+msgid "Lesezeit"
+msgstr ""
+
+#: blocks/lesezeit/index.js:41
+msgid "Wörter pro Minute"
+msgstr ""
+
+#: blocks/lesezeit/index.js:42
+msgid "Durchschnittliches Lesetempo. 200 ist ein üblicher Richtwert."
+msgstr ""
+
+#: blocks/lesezeit/index.js:52
+msgid "Symbol anzeigen"
+msgstr ""
+
+#: blocks/lesezeit/index.js:59
+msgid "Präfix"
+msgstr ""
+
+#: blocks/lesezeit/index.js:60
+msgid "Steht vor der Zeitangabe, z. B. „ca.“. Leer lassen für keinen Präfix."
+msgstr ""
+
+#: blocks/lesezeit/index.js:80
+msgid "Noch kein Inhalt zum Auswerten."
+msgstr ""
+
+#: blocks/menu/index.js:21
+msgid "Einstellungen"
+msgstr ""
+
+#: blocks/menu/index.js:23
+msgid "Anzeigeort"
+msgstr ""
+
+#: blocks/menu/index.js:34
+msgid "Menüs bearbeiten"
+msgstr ""
+
+#: blocks/menu/index.js:46
+#: blocks/menu/index.js:51
+msgid "Menü (DK)"
+msgstr ""
+
+#: blocks/menu/index.js:47
+msgid "Diesem Anzeigeort ist noch kein Menü zugewiesen."
+msgstr ""
+
+#: blocks/tab/index.js:15
+msgid "Inhalt des Tabs …"
+msgstr ""
+
+#: blocks/tab/index.js:27
+msgid "Tab-Beschriftung"
+msgstr ""
+
+#: blocks/tab/index.js:29
+msgid "Kurze Beschriftung (mobil)"
+msgstr ""
+
+#: blocks/tab/index.js:30
+msgid "Wird unter 600 px statt des vollen Titels angezeigt, z. B. „Studierende“. Leer lassen, um immer den vollen Titel zu zeigen."
+msgstr ""
+
+#: blocks/tab/index.js:46
+msgid "Tab-Titel …"
+msgstr ""
+
+#: blocks/tabs/index.js:31
+msgid "Barrierefreiheit"
+msgstr ""
+
+#: blocks/tabs/index.js:33
+msgid "Beschriftung der Tab-Leiste"
+msgstr ""
+
+#: blocks/tabs/index.js:34
+msgid "Wird Screenreadern als aria-label vorgelesen, z. B. „Zielgruppen“. Nicht sichtbar."
+msgstr ""
+
+#: blocks/text-and-image/index.js:21
+msgid "Überschrift …"
+msgstr ""
+
+#: blocks/text-and-image/index.js:22
+msgid "Text …"
+msgstr ""
+
+#: blocks/text-and-image/index.js:43
+msgid "Bild"
+msgstr ""
+
+#: blocks/text-and-image/index.js:70
+msgid "Layout"
+msgstr ""
+
+#: blocks/text-and-image/index.js:72
+msgid "Bildposition"
+msgstr ""
+
+#: blocks/text-and-image/index.js:75
+msgid "Links"
+msgstr ""
+
+#: blocks/text-and-image/index.js:76
+msgid "Rechts"
+msgstr ""
+
+#: blocks/text-and-image/index.js:81
+msgid "Alternativtext"
+msgstr ""
+
+#: blocks/text-and-image/index.js:82
+msgid "Beschreibt das Bild für Screenreader. Leer lassen, wenn das Bild rein dekorativ ist."
+msgstr ""
+
+#: notes/block-scaffolds/starter/index.js:37
+msgid "Text eingeben …"
+msgstr ""
+
+#: blocks/lesezeit/block.json
+msgctxt "block title"
+msgid "Lesezeit"
+msgstr ""
+
+#: blocks/lesezeit/block.json
+msgctxt "block description"
+msgid "Zeigt die geschätzte Lesezeit des aktuellen Beitrags, berechnet beim Rendern."
+msgstr ""
+
+#: blocks/lesezeit/block.json
+msgctxt "block keyword"
+msgid "lesezeit"
+msgstr ""
+
+#: blocks/lesezeit/block.json
+msgctxt "block keyword"
+msgid "reading time"
+msgstr ""
+
+#: blocks/lesezeit/block.json
+msgctxt "block keyword"
+msgid "dauer"
+msgstr ""
+
+#: blocks/menu/block.json
+msgctxt "block title"
+msgid "Menü (DK)"
+msgstr ""
+
+#: blocks/menu/block.json
+msgctxt "block description"
+msgid "Zeigt ein Menü aus Design → Menüs an. Der Anzeigeort wird im Block gewählt."
+msgstr ""
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "menu"
+msgstr ""
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "navigation"
+msgstr ""
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "menü"
+msgstr ""
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "footer"
+msgstr ""
+
+#: blocks/tab/block.json
+msgctxt "block title"
+msgid "Tab (DK)"
+msgstr ""
+
+#: blocks/tab/block.json
+msgctxt "block description"
+msgid "Ein einzelner Tab. Nur innerhalb von „Tabs“ verwendbar."
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block title"
+msgid "Tabs (DK)"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block description"
+msgid "Tab-Sektion mit umschaltbaren Panels. Die Panels enthalten beliebige Blöcke."
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "tabs"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "reiter"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "zielgruppen"
+msgstr ""
+
+#: blocks/text-and-image/block.json
+msgctxt "block title"
+msgid "Text And Image (DK)"
+msgstr ""
+
+#: blocks/text-and-image/block.json
+msgctxt "block description"
+msgid "Bild neben Text. Struktur liegt lesbar in render.php, Text kommt aus InnerBlocks."
+msgstr ""
+
+#: blocks/text-and-image/block.json
+msgctxt "block keyword"
+msgid "text"
+msgstr ""
+
+#: blocks/text-and-image/block.json
+msgctxt "block keyword"
+msgid "bild"
+msgstr ""
+
+#: blocks/text-and-image/block.json
+msgctxt "block keyword"
+msgid "image"
+msgstr ""
+
+#: blocks/text-and-image/block.json
+msgctxt "block keyword"
+msgid "medien"
+msgstr ""
+
+#: notes/block-scaffolds/starter/block.json
+msgctxt "block title"
+msgid "Starter (DK)"
+msgstr ""
+
+#: notes/block-scaffolds/starter/block.json
+msgctxt "block description"
+msgid "Leeres Grundgerüst zum Kopieren. Ein Attribut, ein Textfeld, sonst nichts."
+msgstr ""
+
+#: notes/block-scaffolds/starter/block.json
+msgctxt "block keyword"
+msgid "starter"
+msgstr ""
+
+#: notes/block-scaffolds/starter/block.json
+msgctxt "block keyword"
+msgid "vorlage"
+msgstr ""
+
+#: notes/block-scaffolds/starter/block.json
+msgctxt "block keyword"
+msgid "gerüst"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Weiß"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Schwarz"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Blau"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cyan"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Grün"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gelb"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Rot"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pink"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pink hell"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Grau"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Fläche hell"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Barlow"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XS (16)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "S (18)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "M (20)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "L (24)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "XL (32)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "2XL (42)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "3XL (64)"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "1 XS"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2 S"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3 M"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4 L"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5 XL"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6 2XL"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "7 3XL"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Social-Media-Links"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Social-Media-Links (English)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Landingpage (ohne Titel)"
+msgstr ""
