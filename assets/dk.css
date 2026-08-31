@@ -34,8 +34,6 @@
 	border: 0;
 }
 
-/* ---------------------------------------------------------------- buttons */
-
 .wp-block-button.is-style-outline > .wp-block-button__link {
 	border: 2px solid var(--wp--preset--color--contrast);
 	background: transparent;
@@ -79,8 +77,6 @@
 	background: var(--wp--preset--color--base);
 	color: var(--wp--preset--color--primary);
 }
-
-/* ----------------------------------------------------------------- header */
 
 .wp-site-blocks > header:has(.dk-header) {
 	position: sticky;
@@ -160,8 +156,6 @@
 		background-position: right 8px center;
 	}
 }
-
-/* ------------------------------------------------------------------- hero */
 
 .dk-hero {
 	position: relative;
@@ -306,8 +300,6 @@
 	}
 }
 
-/* --------------------------------------------------------- anchor targets */
-
 :where([id]) {
 	scroll-margin-top: 112px;
 }
@@ -324,8 +316,6 @@
 	}
 }
 
-/* ------------------------------------------------------------- grey bands */
-
 .dk-band {
 	background: var(--wp--preset--color--surface);
 	padding-block: var(--wp--preset--spacing--70);
@@ -334,8 +324,6 @@
 .dk-band + .dk-band {
 	padding-top: 0;
 }
-
-/* --------------------------------------------------------------- 3 steps */
 
 .dk-steps__grid {
 	display: grid;
@@ -398,8 +386,6 @@
 .dk-step__text {
 	margin: 0;
 }
-
-/* ------------------------------------------------- audience (pill toggle) */
 
 .dk-audience {
 	padding-block: var(--wp--preset--spacing--70);
@@ -520,8 +506,6 @@
 	color: var(--wp--preset--color--base);
 }
 
-/* --------------------------------------------------------------- teasers */
-
 .dk-teasers__grid {
 	display: grid;
 	gap: var(--wp--preset--spacing--60);
@@ -579,8 +563,6 @@
 		text-align: center;
 	}
 }
-
-/* ------------------------------------------------------- about / logowall */
 
 .dk-about__grid {
 	display: grid;
@@ -684,8 +666,6 @@
 	}
 }
 
-/* ------------------------------------------------------- digitalcheck cta */
-
 .dk-digitalcheck {
 	display: grid;
 	gap: var(--wp--preset--spacing--40);
@@ -733,8 +713,6 @@
 	font-weight: 700;
 	line-height: 1.1;
 }
-
-/* ------------------------------------------------------------- cta banner */
 
 .dk-cta {
 	position: relative;
@@ -791,8 +769,6 @@
 		text-align: center;
 	}
 }
-
-/* ----------------------------------------------------------------- footer */
 
 .dk-footer {
 	background: var(--wp--preset--color--base);
@@ -886,8 +862,6 @@
 		font-size: 0.875rem;
 	}
 }
-
-/* ----------------------------------------------------------- ai disclosure */
 
 .dk-ai-note {
 	background: var(--wp--preset--color--surface);
