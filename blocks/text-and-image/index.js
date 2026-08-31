@@ -1,10 +1,3 @@
-/**
- * Editor code for dk/text-and-image.
- *
- * The canonical HTML structure lives in render.php. This file only mirrors it
- * closely enough to be editable — a figure and a body — and adds the controls.
- * The text side is InnerBlocks, so no content markup is written in JavaScript.
- */
 ( function ( blocks, blockEditor, components, element, i18n ) {
 	'use strict';
 
@@ -21,7 +14,6 @@
 				className: 'dk-text-and-image is-media-' + ( a.mediaPosition === 'right' ? 'right' : 'left' )
 			} );
 
-			/* The text column. Editors compose it from ordinary core blocks. */
 			var innerProps = blockEditor.useInnerBlocksProps(
 				{ className: 'dk-text-and-image__body' },
 				{
@@ -58,7 +50,6 @@
 				Fragment,
 				null,
 
-				/* Toolbar: swap the image without going to the sidebar. */
 				a.mediaUrl && el(
 					blockEditor.BlockControls,
 					null,
@@ -95,7 +86,6 @@
 					)
 				),
 
-				/* Mirrors render.php: figure + body. */
 				el(
 					'div',
 					blockProps,
@@ -105,7 +95,6 @@
 			);
 		},
 
-		/* InnerBlocks children must be saved so render.php receives $content. */
 		save: function () {
 			return el( blockEditor.InnerBlocks.Content );
 		}

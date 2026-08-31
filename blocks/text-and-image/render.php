@@ -1,18 +1,4 @@
 <?php
-/**
- * Front-end output for dk/text-and-image.
- *
- * THIS FILE IS THE HTML TEMPLATE.
- *
- * Everything below the `?>` is ordinary HTML with small <?php ?> holes punched
- * in it for values. That is the answer to "where do I write readable markup for
- * a block": right here. You can read the nesting top to bottom, and the only
- * PHP in the structure is escaping and one if/else.
- *
- * The text side is NOT written here — `$content` is whatever inner blocks the
- * editor put inside (heading, paragraphs, buttons, anything). That keeps this
- * template about STRUCTURE and leaves content to the editor.
- */
 
 $dk_position = 'right' === $attributes['mediaPosition'] ? 'right' : 'left';
 
