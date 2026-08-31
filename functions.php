@@ -284,7 +284,7 @@ function dk_theme_enqueue_editor_variations() {
 	wp_enqueue_script(
 		'dk-theme-editor-variations',
 		get_theme_file_uri( 'assets/editor-variations.js' ),
-		array( 'wp-blocks', 'wp-i18n' ),
+		array( 'wp-blocks', 'wp-dom-ready', 'wp-element', 'wp-i18n' ),
 		DK_THEME_VERSION,
 		true
 	);
@@ -318,6 +318,12 @@ function dk_theme_menu_locations_for_editor() {
 	wp_add_inline_script(
 		'dk-menu-editor-script',
 		'window.dkThemeMenuLocations = ' . wp_json_encode( $locations ) . ';',
+		'before'
+	);
+
+	wp_add_inline_script(
+		'dk-theme-editor-variations',
+		'window.dkThemeSocialIcons = ' . wp_json_encode( dk_theme_social_icon_shapes() ) . ';',
 		'before'
 	);
 }
@@ -405,3 +411,36 @@ function dk_theme_social_link_services( $services ) {
 	return $services;
 }
 add_filter( 'block_core_social_link_get_services', 'dk_theme_social_link_services' );
+
+function dk_theme_social_icon_shapes() {
+	$shapes = array();
+
+	foreach ( glob( get_theme_file_path( 'assets/icons/*.svg' ) ) as $file ) {
+		$svg = (string) file_get_contents( $file );
+
+		if ( ! preg_match( '/viewBox="([^"]+)"/', $svg, $view_box ) ) {
+			continue;
+		}
+
+		preg_match_all( '/<path[^>]*d="([^"]+)"[^>]*fill="([^"]+)"/', $svg, $paths, PREG_SET_ORDER );
+
+		if ( ! $paths ) {
+			continue;
+		}
+
+		$shapes[ basename( $file, '.svg' ) ] = array(
+			'viewBox' => $view_box[1],
+			'paths'   => array_map(
+				static function ( $path ) {
+					return array(
+						'd'    => $path[1],
+						'fill' => $path[2],
+					);
+				},
+				$paths
+			),
+		);
+	}
+
+	return $shapes;
+}
