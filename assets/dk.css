@@ -204,7 +204,7 @@
 }
 
 .dk-hero__text > * {
-	max-width: 42rem;
+	max-width: min(42rem, 46vw);
 }
 
 .dk-ai-badge {
