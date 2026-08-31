@@ -305,6 +305,10 @@ function dk_theme_menu_locations_for_editor() {
 	$locations = array();
 
 	foreach ( get_registered_nav_menus() as $slug => $label ) {
+		if ( str_contains( $slug, '___' ) ) {
+			continue;
+		}
+
 		$locations[] = array(
 			'slug'  => $slug,
 			'label' => $label,
