@@ -1,13 +1,3 @@
-/*
- * Editor-only styles for dk/tabs.
- *
- * Loaded via the "editorStyle" key in block.json, which enqueues it ONLY inside
- * the editor. Front-end visitors never download it. Keeping editor affordances
- * out of style.css matters under apiVersion 3, where the canvas is an iframe:
- * anything the block needs to look right in the editor must be enqueued for the
- * editor explicitly, and anything shipped in style.css is paid for by every
- * visitor whether they need it or not.
- */
 .dk-tabs--editing > .dk-tab--editing + .dk-tab--editing {
 	margin-top: var(--wp--preset--spacing--40);
 }

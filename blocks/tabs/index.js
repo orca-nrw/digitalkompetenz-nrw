@@ -13,19 +13,6 @@
 
 	blocks.registerBlockType( 'dk/tabs', {
 		edit: function ( props ) {
-			/*
-			 * useInnerBlocksProps MERGES the block props with the inner-blocks
-			 * props and returns one object to spread on a single element. The
-			 * older pattern of nesting <InnerBlocks /> inside a wrapper still
-			 * works but loses the drag-and-drop affordances the editor attaches
-			 * to the merged props.
-			 *
-			 * In the editor every tab is shown stacked and expanded rather than
-			 * as a real tab strip. That is a deliberate trade-off: editing
-			 * content hidden behind an inactive tab is the single most annoying
-			 * thing about tab blocks, and showing everything sidesteps it. The
-			 * front end is what actually tabs.
-			 */
 			var blockProps = blockEditor.useBlockProps( { className: 'dk-tabs dk-tabs--editing' } );
 			var innerProps = blockEditor.useInnerBlocksProps( blockProps, {
 				allowedBlocks: [ 'dk/tab' ],
@@ -56,13 +43,6 @@
 			);
 		},
 
-		/*
-		 * A dynamic block normally saves nothing. This one is the exception:
-		 * it must save its CHILDREN, or render.php would receive an empty
-		 * inner-block tree. InnerBlocks.Content writes the children and nothing
-		 * else — no wrapper — which is exactly right, because render.php builds
-		 * the wrapper itself.
-		 */
 		save: function () {
 			return el( blockEditor.InnerBlocks.Content );
 		}
