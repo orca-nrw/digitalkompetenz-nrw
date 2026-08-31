@@ -23,9 +23,9 @@ $dk_logo = get_theme_file_uri( 'assets/images/logo-digitalcheck-nrw.webp' );
 		<!-- wp:group {"className":"dk-digitalcheck__text","layout":{"type":"default"}} -->
 		<div class="wp-block-group dk-digitalcheck__text">
 
-			<!-- wp:paragraph {"className":"dk-digitalcheck__title"} -->
-			<p class="dk-digitalcheck__title"><?php echo esc_html__( 'Sie möchten Ihre digitalen Kompetenzen außerhalb des Hochschulkontextes testen?', 'dk-theme' ); ?></p>
-			<!-- /wp:paragraph -->
+			<!-- wp:heading {"level":2,"className":"dk-digitalcheck__title"} -->
+			<h2 class="wp-block-heading dk-digitalcheck__title"><?php echo esc_html__( 'Sie möchten Ihre digitalen Kompetenzen außerhalb des Hochschulkontextes testen?', 'dk-theme' ); ?></h2>
+			<!-- /wp:heading -->
 
 			<!-- wp:paragraph -->
 			<p><?php printf( esc_html__( 'Dann schauen Sie beim %s vorbei.', 'dk-theme' ), '<strong>Digitalcheck.nrw</strong>' ); ?></p>
