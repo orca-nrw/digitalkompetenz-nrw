@@ -14,15 +14,15 @@ $dk_logos = array(
 		'alt'   => __( 'Logo Universität Bonn', 'dk-theme' ),
 	),
 	array(
-		'image' => get_theme_file_uri( 'assets/images/logo-th-koeln.svg' ),
+		'image' => get_theme_file_uri( 'assets/images/logo-th-koeln.png' ),
 		'alt'   => __( 'Logo Technology Arts Sciences TH Köln', 'dk-theme' ),
 	),
 	array(
-		'image' => get_theme_file_uri( 'assets/images/logo-hs-niederrhein.svg' ),
+		'image' => get_theme_file_uri( 'assets/images/logo-hs-niederrhein.png' ),
 		'alt'   => __( 'Logo Hochschule Niederrhein University of Applied Sciences', 'dk-theme' ),
 	),
 	array(
-		'image' => get_theme_file_uri( 'assets/images/logo-cls-rwth.svg' ),
+		'image' => get_theme_file_uri( 'assets/images/logo-cls-rwth.png' ),
 		'alt'   => __( 'Logo CLS Center für Lehr- und Lernservices, RWTH Aachen University', 'dk-theme' ),
 	),
 );
