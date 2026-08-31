@@ -9,11 +9,6 @@
 		edit: function ( props ) {
 			var blockProps = blockEditor.useBlockProps( { className: 'dk-tab dk-tab--editing' } );
 
-			/*
-			 * Not merged with blockProps here, because this block renders TWO
-			 * children — the label and the content area — and only the content
-			 * area should accept inner blocks.
-			 */
 			var innerProps = blockEditor.useInnerBlocksProps(
 				{ className: 'dk-tab__content' },
 				{
@@ -47,13 +42,6 @@
 					tagName: 'span',
 					className: 'dk-tab__label',
 					value: props.attributes.label,
-					/*
-					 * allowedFormats: [] keeps the label plain text. The label
-					 * is rendered into a <button>, and bold/link markup inside
-					 * a tab button is both invalid and an accessibility problem.
-					 * render.php also runs wp_strip_all_tags() as a second line
-					 * of defence.
-					 */
 					allowedFormats: [],
 					placeholder: __( 'Tab-Titel …', 'dk-theme' ),
 					onChange: function ( value ) {
