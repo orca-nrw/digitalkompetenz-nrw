@@ -8,7 +8,7 @@
  * Viewport Width: 1400
  */
 
-$dk_logo = get_theme_file_uri( 'assets/images/logo-digitalcheck-nrw.png' );
+$dk_logo = get_theme_file_uri( 'assets/images/logo-digitalcheck-nrw.webp' );
 ?>
 <!-- wp:group {"align":"full","className":"dk-band","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull dk-band">
