@@ -260,13 +260,13 @@
 				},
 				{
 					"slug": "60",
-					"name": "5 XL",
-					"size": "clamp(2.5rem, 5vw, 3.75rem)"
+					"name": "5 Section half",
+					"size": "clamp(1.75rem, 3.5vw, 3.75rem)"
 				},
 				{
 					"slug": "70",
-					"name": "6 2XL",
-					"size": "clamp(3rem, 7vw, 5.125rem)"
+					"name": "6 Section",
+					"size": "clamp(3.5rem, 7vw, 7.5rem)"
 				},
 				{
 					"slug": "80",
@@ -300,6 +300,10 @@
 				"card": "24px",
 				"media": "40px",
 				"pill": "100px"
+			},
+			"space": {
+				"block": "clamp(3rem, 5.8vw, 6.25rem)",
+				"before-band": "clamp(3rem, 5.1vw, 5.5rem)"
 			},
 			"lineHeight": {
 				"body": "1.6",

@@ -29,8 +29,8 @@ $dk_teasers = array(
 	),
 );
 ?>
-<!-- wp:group {"align":"full","className":"dk-teasers","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull dk-teasers" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--70)">
+<!-- wp:group {"align":"full","className":"dk-teasers","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull dk-teasers">
 
 	<!-- wp:heading {"level":2,"className":"screen-reader-text"} -->
 	<h2 class="wp-block-heading screen-reader-text"><?php echo esc_html__( 'Unsere Angebote', 'dk-theme' ); ?></h2>
