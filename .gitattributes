@@ -2,3 +2,4 @@
 .gitignore export-ignore
 docker-compose.yml export-ignore
 README.md export-ignore
+EDITOR-GUIDE.md export-ignore
