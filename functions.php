@@ -430,3 +430,20 @@ function dk_theme_social_icon_shapes() {
 
 	return $shapes;
 }
+
+function dk_theme_disable_comments() {
+	remove_post_type_support( 'post', 'comments' );
+	remove_post_type_support( 'post', 'trackbacks' );
+	remove_post_type_support( 'page', 'comments' );
+	remove_post_type_support( 'page', 'trackbacks' );
+}
+add_action( 'init', 'dk_theme_disable_comments' );
+
+add_filter( 'comments_open', '__return_false', 20 );
+add_filter( 'pings_open', '__return_false', 20 );
+add_filter( 'comments_array', '__return_empty_array', 20 );
+
+function dk_theme_hide_comments_admin_menu() {
+	remove_menu_page( 'edit-comments.php' );
+}
+add_action( 'admin_menu', 'dk_theme_hide_comments_admin_menu' );
