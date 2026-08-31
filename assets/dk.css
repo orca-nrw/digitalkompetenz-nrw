@@ -740,6 +740,7 @@
 	flex-direction: column;
 	justify-content: center;
 	min-height: 406px;
+	background-position: 50% 100%;
 }
 
 .dk-cta::before {
@@ -747,20 +748,24 @@
 	position: absolute;
 	inset: 0;
 	z-index: -1;
-	background: rgb(0 0 0 / 48%);
+	background:
+		linear-gradient(
+			to top,
+			rgb(0 147 66 / 26%) 0%,
+			rgb(0 147 66 / 0%) 38%
+		),
+		rgb(0 0 0 / 40%);
 }
 
 @media (max-width: 781px) {
 	.dk-cta {
-		background-size: 306% auto !important;
-		background-position: 50% 22%;
+		background-size: 318% auto !important;
 	}
 }
 
 @media (min-width: 782px) {
 	.dk-cta {
 		min-height: 604px;
-		background-position: 50% 60%;
 	}
 }
 
