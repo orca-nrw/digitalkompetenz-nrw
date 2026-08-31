@@ -329,20 +329,6 @@ function dk_theme_menu_locations_for_editor() {
 }
 add_action( 'enqueue_block_editor_assets', 'dk_theme_menu_locations_for_editor' );
 
-function dk_theme_menu_interactivity_state() {
-	wp_interactivity_state(
-		'dk/menu',
-		array(
-			'toggleLabel' => __( 'Menü öffnen', 'dk-theme' ),
-			'labels'      => array(
-				'open'  => __( 'Menü öffnen', 'dk-theme' ),
-				'close' => __( 'Menü schließen', 'dk-theme' ),
-			),
-		)
-	);
-}
-add_action( 'init', 'dk_theme_menu_interactivity_state', 11 );
-
 function dk_theme_menu_link_attributes( $atts, $item ) {
 	if ( empty( $atts['aria-current'] ) || 'custom' !== $item->type ) {
 		return $atts;
