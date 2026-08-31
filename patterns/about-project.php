@@ -10,11 +10,11 @@
 
 $dk_funders = array(
 	array(
-		'image' => get_theme_file_uri( 'assets/images/logo-dh-nrw.svg' ),
+		'image' => get_theme_file_uri( 'assets/images/logo-dh-nrw.png' ),
 		'alt'   => __( 'Logo Digitale Hochschule NRW', 'dk-theme' ),
 	),
 	array(
-		'image' => get_theme_file_uri( 'assets/images/logo-mkw-nrw.svg' ),
+		'image' => get_theme_file_uri( 'assets/images/logo-mkw-nrw.png' ),
 		'alt'   => __( 'Logo Ministerium für Kultur und Wissenschaft des Landes Nordrhein-Westfalen', 'dk-theme' ),
 	),
 );
