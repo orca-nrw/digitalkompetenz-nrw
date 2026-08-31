@@ -36,6 +36,12 @@ An unassigned slot renders nothing, and the block shows a notice in the editor. 
 
 The `dk/menu` block reads a slot; its *Anzeigeort* is set in the block sidebar. It is already placed in the header template part and the footer pattern.
 
+## Language-specific template parts
+
+A template part gets a language variant by adding `-<language>` to its file name. `parts/social.html` is the German version, `parts/social-en.html` the English one; on an English page the theme swaps the slug before the block renders. The variant has to be registered in `theme.json` under `templateParts` to appear in the editor.
+
+Both variants are edited separately under **Design → Editor → Vorlagen → Allgemein**. The default language needs no suffix, and a part without a variant is used for every language.
+
 ## Local development
 
 Requires Docker.
