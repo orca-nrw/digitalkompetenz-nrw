@@ -18,6 +18,24 @@ Install or update on the target instance: Design → Themes → **Theme hochlade
 
 Activate once under Design → Themes → **DK Theme**. The theme lives in `wp-content/themes/dk-theme`; make sure `wp-content` is a persistent volume so it survives container recreation.
 
+## Menus
+
+The header and footer links come from menu locations, not from blocks in the Site Editor. After activating the theme:
+
+1. **Design → Menüs** — create the menus and their entries.
+2. Assign them under *Anzeigeorte*. With Polylang active there is one slot per language:
+
+   | Slot | Menu |
+   |---|---|
+   | Hauptnavigation Deutsch | header, German |
+   | Hauptnavigation English | header, English |
+   | Footer Deutsch | footer, German |
+   | Footer English | footer, English |
+
+An unassigned slot renders nothing, and the block shows a notice in the editor. Menu names are free — only the assignment matters.
+
+The `dk/menu` block reads a slot; its *Anzeigeort* is set in the block sidebar. It is already placed in the header template part and the footer pattern.
+
 ## Local development
 
 Requires Docker.
