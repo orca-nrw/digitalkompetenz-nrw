@@ -41,6 +41,10 @@ $dk_audiences = array(
 <!-- wp:group {"align":"full","className":"dk-audience","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull dk-audience">
 
+	<!-- wp:heading {"level":2,"className":"screen-reader-text"} -->
+	<h2 class="wp-block-heading screen-reader-text"><?php echo esc_html__( 'Angebote für Ihre Zielgruppe', 'dk-theme' ); ?></h2>
+	<!-- /wp:heading -->
+
 	<!-- wp:group {"className":"dk-audience__card","layout":{"type":"default"}} -->
 	<div class="wp-block-group dk-audience__card">
 
