@@ -21,8 +21,8 @@ $dk_ai_icon = get_theme_file_uri( 'assets/images/label-ai-white.svg' );
 		<h1 class="wp-block-heading has-xxx-large-font-size"><?php echo esc_html__( 'Digital weiterkommen', 'dk-theme' ); ?></h1>
 		<!-- /wp:heading -->
 
-		<!-- wp:paragraph {"className":"dk-hero__lead","style":{"spacing":{"margin":{"top":"var:preset|spacing|30"}}}} -->
-		<p class="dk-hero__lead" style="margin-top:var(--wp--preset--spacing--30)"><?php echo esc_html__( 'Ein Angebot speziell für Hochschulen in NRW.', 'dk-theme' ); ?></p>
+		<!-- wp:paragraph {"className":"dk-hero__lead"} -->
+		<p class="dk-hero__lead"><?php echo esc_html__( 'Ein Angebot speziell für Hochschulen in NRW.', 'dk-theme' ); ?></p>
 		<!-- /wp:paragraph -->
 
 		<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"},"blockGap":"16px"}},"layout":{"type":"flex","flexWrap":"wrap"}} -->
