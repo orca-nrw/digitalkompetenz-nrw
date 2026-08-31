@@ -380,3 +380,28 @@ function dk_theme_localize_template_part( $parsed_block ) {
 	return $parsed_block;
 }
 add_filter( 'render_block_data', 'dk_theme_localize_template_part' );
+
+function dk_theme_social_icon_svg( $service ) {
+	static $icons = array();
+
+	if ( ! isset( $icons[ $service ] ) ) {
+		$path = get_theme_file_path( 'assets/icons/' . $service . '.svg' );
+
+		$icons[ $service ] = file_exists( $path ) ? trim( (string) file_get_contents( $path ) ) : '';
+	}
+
+	return $icons[ $service ];
+}
+
+function dk_theme_social_link_services( $services ) {
+	foreach ( array_keys( $services ) as $service ) {
+		$icon = dk_theme_social_icon_svg( $service );
+
+		if ( $icon ) {
+			$services[ $service ]['icon'] = $icon;
+		}
+	}
+
+	return $services;
+}
+add_filter( 'block_core_social_link_get_services', 'dk_theme_social_link_services' );
