@@ -16,7 +16,7 @@ $dk_teasers = array(
 		'title'  => __( 'Kompetenz-Check', 'dk-theme' ),
 		'text'   => __( 'In rund 10 Minuten ein ehrliches Bild Ihrer digitalen Kompetenzen, differenziert nach Themenbereichen. Auf Augenhöhe, mit Fokus auf Ihre Stärken und Entwicklungspotential.', 'dk-theme' ),
 		'cta'    => __( 'Kompetenz-Check starten', 'dk-theme' ),
-		'href'   => '#kompetenz-check',
+		'href'   => 'https://digitalkompetenz.nrw/moodle/mod/testmaker5/view.php/3/',
 	),
 	array(
 		'anchor' => 'weiterbildungsangebote',
@@ -25,7 +25,7 @@ $dk_teasers = array(
 		'title'  => __( 'Weiterbildungsangebote', 'dk-theme' ),
 		'text'   => __( 'Hunderte Angebote aus NRW und darüber hinaus, gefiltert auf das, was zu Ihrem Ergebnis und Ihrem Hochschulkontext passt.', 'dk-theme' ),
 		'cta'    => __( 'Angebote entdecken', 'dk-theme' ),
-		'href'   => '#weiterbildungsangebote',
+		'href'   => 'https://digitalkompetenz.nrw/einstellungen',
 	),
 );
 ?>
