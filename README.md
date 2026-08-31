@@ -42,6 +42,22 @@ A template part gets a language variant by adding `-<language>` to its file name
 
 Both variants are edited separately under **Design → Editor → Vorlagen → Allgemein**. The default language needs no suffix, and a part without a variant is used for every language.
 
+## Translations
+
+Page content is translated per page: the German page and the English page are separate posts, each edited on its own. The theme only contributes a handful of its own strings — the footer label, the AI note, the navigation landmarks and the mobile menu button.
+
+Those live in `languages/`:
+
+```
+languages/dk-theme.pot   template, regenerate with: wp i18n make-pot . languages/dk-theme.pot
+languages/en_US.po       English translation
+languages/en_US.mo       compiled, this is the file WordPress reads
+```
+
+A theme's own language folder uses `{locale}.mo`, not `{textdomain}-{locale}.mo` — the latter only applies under `wp-content/languages/themes/`. After editing the `.po`, recompile with `msgfmt -o languages/en_US.mo languages/en_US.po`.
+
+Strings that reach the front end must be resolved while rendering, not on `init`: the language is only known once the query has been parsed, so anything registered earlier is baked in the default language.
+
 ## Local development
 
 Requires Docker.
