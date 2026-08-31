@@ -204,7 +204,7 @@
 }
 
 .dk-hero__text > * {
-	max-width: min(42rem, 46vw);
+	max-width: 100%;
 }
 
 .dk-ai-badge {
@@ -282,6 +282,10 @@
 }
 
 @media (min-width: 782px) {
+	.dk-hero__text > * {
+		max-width: min(42rem, 46vw);
+	}
+
 	.dk-hero {
 		--dk-hero-band: min(34.95vw, 604px);
 		--dk-hero-lift: min(5.15vw, 89px);
@@ -823,6 +827,17 @@
 }
 
 @media (max-width: 781px) {
+	.dk-about__col .wp-block-buttons,
+	.dk-about__col .wp-block-button,
+	.dk-about__col .wp-block-button__link {
+		width: 100%;
+	}
+
+	.dk-about__col .wp-block-button__link {
+		display: block;
+		text-align: center;
+	}
+
 	.dk-footer {
 		padding-block: 40px;
 	}
