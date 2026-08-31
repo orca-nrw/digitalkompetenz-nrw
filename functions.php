@@ -353,3 +353,30 @@ function dk_theme_menu_link_attributes( $atts, $item ) {
 	return $atts;
 }
 add_filter( 'nav_menu_link_attributes', 'dk_theme_menu_link_attributes', 10, 2 );
+
+function dk_theme_localize_template_part( $parsed_block ) {
+	if ( 'core/template-part' !== $parsed_block['blockName'] || empty( $parsed_block['attrs']['slug'] ) || ! function_exists( 'pll_current_language' ) ) {
+		return $parsed_block;
+	}
+
+	$lang = pll_current_language();
+
+	if ( ! $lang || $lang === pll_default_language() ) {
+		return $parsed_block;
+	}
+
+	static $resolved = array();
+
+	$slug = $parsed_block['attrs']['slug'] . '-' . $lang;
+
+	if ( ! isset( $resolved[ $slug ] ) ) {
+		$resolved[ $slug ] = (bool) get_block_template( get_stylesheet() . '//' . $slug, 'wp_template_part' );
+	}
+
+	if ( $resolved[ $slug ] ) {
+		$parsed_block['attrs']['slug'] = $slug;
+	}
+
+	return $parsed_block;
+}
+add_filter( 'render_block_data', 'dk_theme_localize_template_part' );
