@@ -19,8 +19,8 @@ $dk_funders = array(
 	),
 );
 ?>
-<!-- wp:group {"align":"full","className":"dk-band dk-about","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull dk-band dk-about">
+<!-- wp:group {"align":"full","anchor":"ueber-das-projekt","className":"dk-band dk-about","layout":{"type":"constrained"}} -->
+<div id="ueber-das-projekt" class="wp-block-group alignfull dk-band dk-about">
 
 	<!-- wp:group {"className":"dk-about__grid","layout":{"type":"default"}} -->
 	<div class="wp-block-group dk-about__grid">
