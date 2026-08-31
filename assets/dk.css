@@ -90,6 +90,10 @@
 }
 
 .dk-header__inner {
+	position: relative;
+}
+
+.dk-header__inner {
 	min-height: 96px;
 }
 
@@ -801,19 +805,20 @@
 	font-size: 32px;
 }
 
-.dk-footer .dk-footer__links {
+.dk-footer .dk-footer__links .dk-menu__list {
+	gap: 30px;
+}
+
+.dk-footer .dk-footer__links .dk-menu__list a {
+	color: var(--wp--preset--color--primary);
 	font-size: 1rem;
 	font-weight: 400;
 	letter-spacing: normal;
-}
-
-.dk-footer .dk-footer__links .wp-block-navigation-item__content {
-	color: var(--wp--preset--color--primary);
 	text-decoration: none;
 }
 
-.dk-footer .dk-footer__links .wp-block-navigation-item__content:hover,
-.dk-footer .dk-footer__links .wp-block-navigation-item__content:focus-visible {
+.dk-footer .dk-footer__links .dk-menu__list a:hover,
+.dk-footer .dk-footer__links .dk-menu__list a:focus-visible {
 	text-decoration: underline;
 }
 
@@ -846,12 +851,14 @@
 
 	.dk-footer .dk-footer__links {
 		flex-basis: 100%;
-		font-size: 0.875rem;
 	}
 
-	.dk-footer .dk-footer__links,
-	.dk-footer .dk-footer__links .wp-block-navigation__container {
+	.dk-footer .dk-footer__links .dk-menu__list {
 		gap: 20px;
+	}
+
+	.dk-footer .dk-footer__links .dk-menu__list a {
+		font-size: 0.875rem;
 	}
 }
 
