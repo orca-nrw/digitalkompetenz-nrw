@@ -1,7 +1,0 @@
-/*
- * Editor ONLY ("editorStyle" in block.json) — never shipped to visitors.
- * Put editing affordances here: placeholders, outlines, drag handles.
- */
-.dk-logo-slider[data-empty="true"] {
-	opacity: 0.6;
-}
