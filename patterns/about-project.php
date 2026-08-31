@@ -53,7 +53,6 @@ $dk_funders = array(
 			<!-- wp:paragraph -->
 			<p><?php
 			printf(
-				/* translators: 1: ministry name, 2: Digitale Hochschule NRW */
 				esc_html__( 'Digitalkompetenz.nrw wurde durch das %1$s gefördert und durch die %2$s empfohlen.', 'dk-theme' ),
 				'<strong>' . esc_html__( 'Ministerium für Kultur und Wissenschaft des Landes Nordrhein-Westfalen (MKW NRW)', 'dk-theme' ) . '</strong>',
 				'<strong>' . esc_html__( 'Digitale Hochschule NRW', 'dk-theme' ) . '</strong>'
