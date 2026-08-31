@@ -467,5 +467,14 @@
 			"title": "Social-Media-Links (English)",
 			"area": "uncategorized"
 		}
+	],
+	"customTemplates": [
+		{
+			"name": "page-landing",
+			"title": "Landingpage (ohne Titel)",
+			"postTypes": [
+				"page"
+			]
+		}
 	]
 }
