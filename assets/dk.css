@@ -82,18 +82,18 @@
 
 /* ----------------------------------------------------------------- header */
 
-.dk-header {
+.wp-site-blocks > header:has(.dk-header) {
 	position: sticky;
 	top: 0;
 	z-index: 100;
+}
+
+.dk-header {
 	background: var(--wp--preset--color--base);
 }
 
 .dk-header__inner {
 	position: relative;
-}
-
-.dk-header__inner {
 	min-height: 96px;
 }
 
@@ -109,7 +109,7 @@
 }
 
 @media (max-height: 600px) {
-	.dk-header {
+	.wp-site-blocks > header:has(.dk-header) {
 		position: static;
 	}
 
@@ -303,6 +303,24 @@
 		background:
 			linear-gradient(to left, rgb(255 255 255 / 0%) 34%, rgb(255 255 255 / 22%) 100%),
 			linear-gradient(196deg, rgb(0 147 66 / 0%) 55%, rgb(0 147 66 / 16%) 100%);
+	}
+}
+
+/* --------------------------------------------------------- anchor targets */
+
+:where([id]) {
+	scroll-margin-top: 112px;
+}
+
+@media (min-width: 782px) {
+	:where([id]) {
+		scroll-margin-top: 144px;
+	}
+}
+
+@media (max-height: 600px) {
+	:where([id]) {
+		scroll-margin-top: 24px;
 	}
 }
 
