@@ -617,6 +617,11 @@
 	grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
 }
 
+.dk-about .dk-logowall__grid {
+	grid-template-columns: repeat(2, 1fr);
+	gap: 16px;
+}
+
 .dk-logo-card {
 	display: flex;
 	align-items: center;
