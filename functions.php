@@ -14,6 +14,12 @@ function dk_theme_setup() {
 	add_theme_support( 'html5', array( 'style', 'script' ) );
 	add_editor_style( array( 'assets/editor.css', 'assets/dk.css' ) );
 	load_theme_textdomain( 'dk-theme', get_template_directory() . '/languages' );
+	register_nav_menus(
+		array(
+			'primary' => __( 'Hauptnavigation', 'dk-theme' ),
+			'footer'  => __( 'Footer', 'dk-theme' ),
+		)
+	);
 }
 add_action( 'after_setup_theme', 'dk_theme_setup' );
 
@@ -223,52 +229,6 @@ function dk_theme_register_synced_pattern() {
 }
 add_action( 'init', 'dk_theme_register_synced_pattern', 11 );
 
-function dk_theme_localize_navigation( $parsed_block ) {
-	if ( 'core/navigation' !== $parsed_block['blockName'] || ! function_exists( 'pll_current_language' ) ) {
-		return $parsed_block;
-	}
-
-	$lang = pll_current_language();
-
-	if ( ! $lang ) {
-		return $parsed_block;
-	}
-
-	$ref = isset( $parsed_block['attrs']['ref'] ) ? (int) $parsed_block['attrs']['ref'] : 0;
-
-	if ( $ref ) {
-		$translated = pll_get_post( $ref, $lang );
-
-		if ( $translated ) {
-			$parsed_block['attrs']['ref'] = $translated;
-		}
-
-		return $parsed_block;
-	}
-
-	$is_footer = str_contains( $parsed_block['attrs']['className'] ?? '', 'dk-footer__links' );
-	$menus     = get_posts(
-		array(
-			'post_type'   => 'wp_navigation',
-			'post_status' => 'publish',
-			'numberposts' => -1,
-			'orderby'     => 'ID',
-			'order'       => 'ASC',
-			'lang'        => $lang,
-		)
-	);
-
-	foreach ( $menus as $menu ) {
-		if ( $is_footer === str_starts_with( $menu->post_name, 'footer' ) ) {
-			$parsed_block['attrs']['ref'] = $menu->ID;
-			break;
-		}
-	}
-
-	return $parsed_block;
-}
-add_filter( 'render_block_data', 'dk_theme_localize_navigation' );
-
 function dk_theme_mark_current_language_option( $content, $block ) {
 	if ( 'polylang/language-switcher' !== $block['blockName'] || str_contains( $content, 'selected' ) || ! function_exists( 'pll_current_language' ) ) {
 		return $content;
@@ -340,3 +300,52 @@ function dk_theme_allow_pattern_block_in_inserter( $args, $name ) {
 	return $args;
 }
 add_filter( 'register_block_type_args', 'dk_theme_allow_pattern_block_in_inserter', 10, 2 );
+
+function dk_theme_menu_locations_for_editor() {
+	$locations = array();
+
+	foreach ( get_registered_nav_menus() as $slug => $label ) {
+		$locations[] = array(
+			'slug'  => $slug,
+			'label' => $label,
+		);
+	}
+
+	wp_add_inline_script(
+		'dk-menu-editor-script',
+		'window.dkThemeMenuLocations = ' . wp_json_encode( $locations ) . ';',
+		'before'
+	);
+}
+add_action( 'enqueue_block_editor_assets', 'dk_theme_menu_locations_for_editor' );
+
+function dk_theme_menu_interactivity_state() {
+	wp_interactivity_state(
+		'dk/menu',
+		array(
+			'toggleLabel' => __( 'Menü öffnen', 'dk-theme' ),
+			'labels'      => array(
+				'open'  => __( 'Menü öffnen', 'dk-theme' ),
+				'close' => __( 'Menü schließen', 'dk-theme' ),
+			),
+		)
+	);
+}
+add_action( 'init', 'dk_theme_menu_interactivity_state', 11 );
+
+function dk_theme_menu_link_attributes( $atts, $item ) {
+	if ( empty( $atts['aria-current'] ) || 'custom' !== $item->type ) {
+		return $atts;
+	}
+
+	$url = wp_parse_url( $item->url );
+
+	if ( empty( $url['fragment'] ) ) {
+		return $atts;
+	}
+
+	unset( $atts['aria-current'] );
+
+	return $atts;
+}
+add_filter( 'nav_menu_link_attributes', 'dk_theme_menu_link_attributes', 10, 2 );
