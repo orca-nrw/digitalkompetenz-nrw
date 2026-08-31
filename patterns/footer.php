@@ -18,13 +18,7 @@
 <p><?php echo esc_html__( 'Folge uns auf', 'dk-theme' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:social-links {"iconColor":"contrast","iconColorValue":"#363634","size":"has-normal-icon-size","className":"is-style-logos-only","layout":{"type":"flex"}} -->
-<ul class="wp-block-social-links has-normal-icon-size has-icon-color is-style-logos-only">
-<!-- wp:social-link {"url":"https://www.facebook.com/","service":"facebook","label":"<?php echo esc_attr__( 'Digitalkompetenz.nrw auf Facebook', 'dk-theme' ); ?>"} /-->
-<!-- wp:social-link {"url":"https://www.instagram.com/","service":"instagram","label":"<?php echo esc_attr__( 'Digitalkompetenz.nrw auf Instagram', 'dk-theme' ); ?>"} /-->
-<!-- wp:social-link {"url":"https://www.linkedin.com/","service":"linkedin","label":"<?php echo esc_attr__( 'Digitalkompetenz.nrw auf LinkedIn', 'dk-theme' ); ?>"} /-->
-</ul>
-<!-- /wp:social-links -->
+<!-- wp:template-part {"slug":"social","tagName":"div","className":"dk-footer__social-icons"} /-->
 </div>
 <!-- /wp:group -->
 
