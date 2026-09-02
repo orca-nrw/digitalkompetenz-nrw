@@ -44,6 +44,10 @@ Activate once under Design → Themes → **DK Theme**. The theme lives in `wp-c
 
 `DK_THEME_VERSION` is read from the `style.css` header at runtime and used as the `ver` of every enqueued stylesheet, so bumping the version also busts the CSS cache.
 
+### Content upgrades
+
+Inserting a pattern copies its blocks into the page, so a later change to a pattern file does not reach pages that already exist. When a release has to change stored content — 0.10.0 turned the hero lead into an `h2` and gave the standard call-to-action buttons a `title` — `dk_theme_upgrade_content()` in `functions.php` rewrites the affected blocks once on the next admin request, through the block parser and `wp_update_post()`, so every touched page keeps a revision. The option `dk_theme_content_version` records the version that has run; the routine can be dropped once every installation is past it.
+
 ## Design tokens
 
 Everything visual is defined in `theme.json`; `assets/dk.css` consumes the generated custom properties and adds no colors or sizes of its own.

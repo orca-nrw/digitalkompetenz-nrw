@@ -6,6 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 define( 'DK_THEME_VERSION', wp_get_theme( 'dk-theme' )->get( 'Version' ) );
 define( 'DK_THEME_SYNCED_PATTERN_OPTION', 'dk_theme_testimonial_pattern_id' );
+define( 'DK_THEME_CONTENT_VERSION_OPTION', 'dk_theme_content_version' );
 
 function dk_theme_setup() {
 	add_theme_support( 'editor-styles' );
@@ -366,6 +367,104 @@ function dk_theme_localize_template_part( $parsed_block ) {
 	return $parsed_block;
 }
 add_filter( 'render_block_data', 'dk_theme_localize_template_part' );
+
+function dk_theme_link_titles() {
+	return array(
+		'https://digitalkompetenz.nrw/moodle/mod/testmaker5/view.php/3' => __( 'Öffnet den Kompetenz-Check auf digitalkompetenz.nrw', 'dk-theme' ),
+		'https://digitalkompetenz.nrw/einstellungen'                    => __( 'Öffnet den Weiterbildungskatalog auf digitalkompetenz.nrw', 'dk-theme' ),
+		'https://www.digitalcheck.nrw'                                  => __( 'Öffnet die Website digitalcheck.nrw', 'dk-theme' ),
+		'#ueber-das-projekt'                                            => __( 'Springt zum Abschnitt „Über das Projekt“', 'dk-theme' ),
+	);
+}
+
+function dk_theme_upgrade_hero_lead( array $block ) {
+	$block['blockName']    = 'core/heading';
+	$block['attrs']        = array( 'level' => 2 ) + $block['attrs'];
+	$block['innerHTML']    = preg_replace( array( '/^(\s*)<p class="/', '/<\/p>(\s*)$/' ), array( '$1<h2 class="wp-block-heading ', '</h2>$1' ), $block['innerHTML'] );
+	$block['innerContent'] = array( $block['innerHTML'] );
+
+	return $block;
+}
+
+function dk_theme_upgrade_button_title( string $html ) {
+	$tags = new WP_HTML_Tag_Processor( $html );
+
+	if ( ! $tags->next_tag( 'a' ) || $tags->get_attribute( 'title' ) ) {
+		return $html;
+	}
+
+	$titles = dk_theme_link_titles();
+	$href   = untrailingslashit( (string) $tags->get_attribute( 'href' ) );
+
+	if ( ! isset( $titles[ $href ] ) ) {
+		return $html;
+	}
+
+	$tags->set_attribute( 'title', $titles[ $href ] );
+
+	return $tags->get_updated_html();
+}
+
+function dk_theme_upgrade_blocks( array $blocks, bool &$changed ) {
+	foreach ( $blocks as &$block ) {
+		if ( 'core/paragraph' === $block['blockName'] && str_contains( $block['attrs']['className'] ?? '', 'dk-hero__lead' ) ) {
+			$block   = dk_theme_upgrade_hero_lead( $block );
+			$changed = true;
+		}
+
+		if ( 'core/button' === $block['blockName'] ) {
+			$html = dk_theme_upgrade_button_title( $block['innerHTML'] );
+
+			if ( $html !== $block['innerHTML'] ) {
+				$block['innerHTML']    = $html;
+				$block['innerContent'] = array( $html );
+				$changed               = true;
+			}
+		}
+
+		if ( ! empty( $block['innerBlocks'] ) ) {
+			$block['innerBlocks'] = dk_theme_upgrade_blocks( $block['innerBlocks'], $changed );
+		}
+	}
+
+	return $blocks;
+}
+
+function dk_theme_upgrade_content() {
+	if ( wp_doing_ajax() || version_compare( get_option( DK_THEME_CONTENT_VERSION_OPTION, '0' ), '0.10.0', '>=' ) ) {
+		return;
+	}
+
+	$pages = get_posts(
+		array(
+			'post_type'        => 'page',
+			'post_status'      => 'any',
+			'numberposts'      => -1,
+			'suppress_filters' => true,
+		)
+	);
+
+	foreach ( $pages as $page ) {
+		if ( ! has_blocks( $page->post_content ) ) {
+			continue;
+		}
+
+		$changed = false;
+		$blocks  = dk_theme_upgrade_blocks( parse_blocks( $page->post_content ), $changed );
+
+		if ( $changed ) {
+			wp_update_post(
+				array(
+					'ID'           => $page->ID,
+					'post_content' => wp_slash( serialize_blocks( $blocks ) ),
+				)
+			);
+		}
+	}
+
+	update_option( DK_THEME_CONTENT_VERSION_OPTION, DK_THEME_VERSION );
+}
+add_action( 'admin_init', 'dk_theme_upgrade_content' );
 
 function dk_theme_disable_comments() {
 	remove_post_type_support( 'post', 'comments' );
