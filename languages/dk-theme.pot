@@ -300,6 +300,10 @@ msgctxt "Pattern title"
 msgid "Footer"
 msgstr ""
 
+#: patterns/header.php:15
+msgid "Digitalkompetenz.nrw – zur Startseite"
+msgstr ""
+
 #: patterns/hero.php
 msgctxt "Pattern title"
 msgid "Hero"

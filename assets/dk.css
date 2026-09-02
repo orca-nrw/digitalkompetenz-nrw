@@ -93,8 +93,12 @@
 	min-height: 96px;
 }
 
-.dk-header .wp-block-site-logo img {
-	width: clamp(124px, 14vw, 232px);
+.dk-header__logo {
+	margin: 0;
+}
+
+.dk-header__logo img {
+	width: clamp(124px, 14vw, 233px);
 	height: auto;
 }
 

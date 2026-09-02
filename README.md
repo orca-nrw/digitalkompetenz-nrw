@@ -127,7 +127,7 @@ One file per page section in `patterns/`, registered automatically by WordPress 
  */
 ```
 
-`dk-sections` is the theme's own inserter category (`Inserter: no` hides a pattern, as in `footer.php`). Patterns are PHP, so labels go through `esc_html__()` and asset URLs through `get_theme_file_uri()`; repeated markup (logo cards, teasers, steps) is generated from an array at the top of the file.
+`dk-sections` is the theme's own inserter category (`Inserter: no` hides a pattern, as in `header.php` and `footer.php`). Patterns are PHP, so labels go through `esc_html__()` and asset URLs through `get_theme_file_uri()`; repeated markup (logo cards, teasers, steps) is generated from an array at the top of the file.
 
 A new section pattern should: wrap everything in one `alignfull` group, give that group a `dk-<section>` class, and leave vertical spacing to `assets/dk.css` — no `style.spacing.padding` block attributes, for the reason given under [Local development](#local-development).
 
@@ -162,7 +162,7 @@ The header and footer links come from menu locations, not from blocks in the Sit
 
 An unassigned slot renders nothing, and the block shows a notice in the editor. Menu names are free — only the assignment matters.
 
-The `dk/menu` block reads a slot; its *Anzeigeort* is set in the block sidebar. It is already placed in the header template part and the footer pattern.
+The `dk/menu` block reads a slot; its *Anzeigeort* is set in the block sidebar. It is already placed in the header and footer patterns.
 
 ## Language-specific template parts
 
@@ -211,7 +211,7 @@ style.css              theme header, single source of the version
 theme.json             design tokens, editor settings, template parts
 functions.php          setup, enqueues, block and pattern registration, Polylang glue
 templates/             block templates (front-page, page, page-landing, index)
-parts/                 header, footer
+parts/                 header, footer (each a one-line wrapper around its pattern)
 patterns/              page sections, one file each
 blocks/                custom blocks (tabs, tab, menu, text-and-image, lesezeit)
 assets/dk.css          the stylesheet

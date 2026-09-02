@@ -29,7 +29,7 @@ The theme is built so that content is yours and design is fixed. Nothing marked 
 | All text on a page | Page editor | editor |
 | Which sections a page has, and in what order | Page editor | editor |
 | Header and footer link lists | `Design → Menüs` | editor |
-| The Digitalkompetenz.nrw logo | Click the logo in the editor | editor |
+| The Digitalkompetenz.nrw logo in the footer | Click the logo in the editor | editor |
 | Partner and funder logos | Click the image → `Ersetzen` | editor |
 | Button destinations | Select the button → link field | editor |
 | Anchor targets on a section | Block sidebar → `Erweitert` | editor |
@@ -104,7 +104,7 @@ German and English are two separate pages that WordPress knows belong together. 
 | | |
 |---|---|
 | **Per language** | All page text, the header menu, the footer menu, page titles and URLs |
-| **Shared** | The logo, the design (colours, fonts, spacing), and the sections themselves |
+| **Shared** | The logos, the design (colours, fonts, spacing), and the sections themselves |
 | **Automatic** | The language switcher in the header, the `/en/` URLs, and the language markers search engines read — nothing to maintain |
 
 ### Starting an English page quickly
@@ -119,7 +119,7 @@ Three parts, each maintained in a different place.
 
 | | |
 |---|---|
-| **Logo** | Click the logo in the editor and replace the image. One upload changes the header, the footer, and both languages at once. |
+| **Logo** | The header shows the logo with the claim "Für Studium, Wissenschaft und Verwaltung". It is part of the theme, like the hero photography, so a change to it goes to the developer. |
 | **Navigation** | Maintained under `Design → Menüs`, not in the page. See below. |
 | **Language switcher** | Automatic. It appears as soon as two languages exist and needs no maintenance. |
 
@@ -181,7 +181,7 @@ Two parts, two places.
 
 | | |
 |---|---|
-| **Logo** | The site logo. Click it in the editor and replace the image. |
+| **Logo** | The site logo without the claim. Click it in the editor and replace the image; one upload changes both languages at once. |
 | **Kontakt, Impressum, Datenschutz, Barrierefreiheit** | `Design → Menüs` → the `Footer Deutsch` and `Footer English` slots |
 
 ---
@@ -271,7 +271,7 @@ These cannot be done from the admin interface, and are quick to hand over.
 
 - A new kind of section, or a change to how an existing one is laid out
 - Colours, fonts, spacing — anything in the design system
-- The hero photography and the audience-tab backgrounds, which are part of the design rather than content
+- The header logo, the hero photography and the audience-tab backgrounds, which are part of the design rather than content
 - Wording of the few phrases the theme supplies itself — "Einzelne Abbildungen sind KI-generiert.", the menu button labels
 - Anything that should look different on mobile than it does now
 
