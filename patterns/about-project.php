@@ -39,7 +39,7 @@ $dk_funders = array(
 			<!-- wp:buttons -->
 			<div class="wp-block-buttons">
 				<!-- wp:button {"className":"is-style-light"} -->
-				<div class="wp-block-button is-style-light"><a class="wp-block-button__link wp-element-button" href="#ueber-das-projekt"><?php echo esc_html__( 'Mehr über das Projekt', 'dk-theme' ); ?></a></div>
+				<div class="wp-block-button is-style-light"><a class="wp-block-button__link wp-element-button" href="#ueber-das-projekt" title="<?php echo esc_attr__( 'Springt zum Abschnitt „Über das Projekt“', 'dk-theme' ); ?>"><?php echo esc_html__( 'Mehr über das Projekt', 'dk-theme' ); ?></a></div>
 				<!-- /wp:button -->
 			</div>
 			<!-- /wp:buttons -->

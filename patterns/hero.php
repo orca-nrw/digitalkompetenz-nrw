@@ -28,11 +28,11 @@ $dk_ai_icon = get_theme_file_uri( 'assets/images/label-ai-white.svg' );
 		<!-- wp:buttons {"style":{"spacing":{"margin":{"top":"var:preset|spacing|50"},"blockGap":"16px"}},"layout":{"type":"flex","flexWrap":"wrap"}} -->
 		<div class="wp-block-buttons" style="margin-top:var(--wp--preset--spacing--50)">
 			<!-- wp:button -->
-			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://digitalkompetenz.nrw/moodle/mod/testmaker5/view.php/3/"><?php echo esc_html__( 'Kompetenz-Check starten', 'dk-theme' ); ?></a></div>
+			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://digitalkompetenz.nrw/moodle/mod/testmaker5/view.php/3/" title="<?php echo esc_attr__( 'Öffnet den Kompetenz-Check auf digitalkompetenz.nrw', 'dk-theme' ); ?>"><?php echo esc_html__( 'Kompetenz-Check starten', 'dk-theme' ); ?></a></div>
 			<!-- /wp:button -->
 
 			<!-- wp:button {"className":"is-style-outline"} -->
-			<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://digitalkompetenz.nrw/einstellungen"><?php echo esc_html__( 'Zum Weiterbildungskatalog', 'dk-theme' ); ?></a></div>
+			<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://digitalkompetenz.nrw/einstellungen" title="<?php echo esc_attr__( 'Öffnet den Weiterbildungskatalog auf digitalkompetenz.nrw', 'dk-theme' ); ?>"><?php echo esc_html__( 'Zum Weiterbildungskatalog', 'dk-theme' ); ?></a></div>
 			<!-- /wp:button -->
 		</div>
 		<!-- /wp:buttons -->

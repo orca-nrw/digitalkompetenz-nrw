@@ -304,6 +304,22 @@ msgstr ""
 msgid "Digitalkompetenz.nrw – zur Startseite"
 msgstr ""
 
+#: patterns/hero.php:31
+msgid "Öffnet den Kompetenz-Check auf digitalkompetenz.nrw"
+msgstr ""
+
+#: patterns/hero.php:35
+msgid "Öffnet den Weiterbildungskatalog auf digitalkompetenz.nrw"
+msgstr ""
+
+#: patterns/digitalcheck-cta.php:40
+msgid "Öffnet die Website digitalcheck.nrw"
+msgstr ""
+
+#: patterns/about-project.php:42
+msgid "Springt zum Abschnitt „Über das Projekt“"
+msgstr ""
+
 #: patterns/hero.php
 msgctxt "Pattern title"
 msgid "Hero"

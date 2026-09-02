@@ -244,6 +244,8 @@ Headings form an outline: one **H1** per page (the hero), **H2** for sections, *
 
 "Mehr über das Projekt" is good. "Hier klicken" and "Mehr" are not — people using screen readers often jump from link to link without the surrounding sentence.
 
+The buttons in the theme's sections also carry a hover text naming where they lead, for example "Öffnet den Kompetenz-Check auf digitalkompetenz.nrw". It shows as a tooltip and is read by assistive technology. When you point a button somewhere else, adjust that text too: select the button, open `Optionen (⋮) → Als HTML bearbeiten`, and change the `title="…"` value. On an English page, translate it like the button label.
+
 ### 4. The accent colours are not for text
 
 The colour palette contains brand accents — cyan, green, yellow, red, pink, grey. They are meant for graphic elements. Used as text colour, several of them do not have enough contrast to be legible and would fail an audit.

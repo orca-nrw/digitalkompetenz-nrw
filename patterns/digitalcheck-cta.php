@@ -37,7 +37,7 @@ $dk_logo = get_theme_file_uri( 'assets/images/logo-digitalcheck-nrw.webp' );
 		<!-- wp:buttons -->
 		<div class="wp-block-buttons">
 			<!-- wp:button -->
-			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://www.digitalcheck.nrw/"><?php echo esc_html__( 'Zum DigitalCheck', 'dk-theme' ); ?></a></div>
+			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://www.digitalcheck.nrw/" title="<?php echo esc_attr__( 'Öffnet die Website digitalcheck.nrw', 'dk-theme' ); ?>"><?php echo esc_html__( 'Zum DigitalCheck', 'dk-theme' ); ?></a></div>
 			<!-- /wp:button -->
 		</div>
 		<!-- /wp:buttons -->
