@@ -166,13 +166,13 @@ The `dk/menu` block reads a slot; its *Anzeigeort* is set in the block sidebar. 
 
 ## Language-specific template parts
 
-A template part gets a language variant by adding `-<language>` to its file name. `parts/social.html` is the German version, `parts/social-en.html` the English one; on an English page the theme swaps the slug before the block renders. The variant has to be registered in `theme.json` under `templateParts` to appear in the editor.
+A template part gets a language variant by adding `-<language>` to its file name: `parts/header.html` would be the German version, `parts/header-en.html` the English one, and on an English page the theme swaps the slug before the block renders. The variant has to be registered in `theme.json` under `templateParts` to appear in the editor. No part currently ships with a variant; the mechanism is there for when one is needed.
 
 Both variants are edited separately under **Design → Editor → Vorlagen → Allgemein**. The default language needs no suffix, and a part without a variant is used for every language.
 
 ## Translations
 
-Page content is translated per page: the German page and the English page are separate posts, each edited on its own. The theme only contributes a handful of its own strings — the footer label, the AI note, the navigation landmarks and the mobile menu button.
+Page content is translated per page: the German page and the English page are separate posts, each edited on its own. The theme only contributes a handful of its own strings — the AI note, the navigation landmarks and the mobile menu button.
 
 Those live in `languages/`:
 
@@ -211,13 +211,13 @@ style.css              theme header, single source of the version
 theme.json             design tokens, editor settings, template parts
 functions.php          setup, enqueues, block and pattern registration, Polylang glue
 templates/             block templates (front-page, page, page-landing, index)
-parts/                 header, footer, social (+ -en variants)
+parts/                 header, footer
 patterns/              page sections, one file each
 blocks/                custom blocks (tabs, tab, menu, text-and-image, lesezeit)
 assets/dk.css          the stylesheet
 assets/editor.css      editor-only additions
 assets/blocks/         per-core-block styles
-assets/images|fonts|icons
+assets/images|fonts
 languages/             .pot, .po, .mo
 docker-compose.yml     local sandbox (dev only, not shipped)
 ```

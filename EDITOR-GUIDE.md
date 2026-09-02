@@ -29,7 +29,6 @@ The theme is built so that content is yours and design is fixed. Nothing marked 
 | All text on a page | Page editor | editor |
 | Which sections a page has, and in what order | Page editor | editor |
 | Header and footer link lists | `Design → Menüs` | editor |
-| Social media links | `Design → Editor → Vorlagen → Allgemein` | editor |
 | The Digitalkompetenz.nrw logo | Click the logo in the editor | editor |
 | Partner and funder logos | Click the image → `Ersetzen` | editor |
 | Button destinations | Select the button → link field | editor |
@@ -104,7 +103,7 @@ German and English are two separate pages that WordPress knows belong together. 
 
 | | |
 |---|---|
-| **Per language** | All page text, the header menu, the footer menu, the social links, page titles and URLs |
+| **Per language** | All page text, the header menu, the footer menu, page titles and URLs |
 | **Shared** | The logo, the design (colours, fonts, spacing), and the sections themselves |
 | **Automatic** | The language switcher in the header, the `/en/` URLs, and the language markers search engines read — nothing to maintain |
 
@@ -178,24 +177,12 @@ The sticky header is accounted for: a jump always lands with the section heading
 
 ## The footer
 
-Three parts, three places — and the social icons are per language.
+Two parts, two places.
 
 | | |
 |---|---|
-| **Logo** | The same site logo as the header. Change it once, it changes everywhere. |
+| **Logo** | The site logo. Click it in the editor and replace the image. |
 | **Kontakt, Impressum, Datenschutz, Barrierefreiheit** | `Design → Menüs` → the `Footer Deutsch` and `Footer English` slots |
-| **Social icons** | `Design → Editor → Vorlagen → Allgemein` |
-
-### Changing the social links
-
-1. **Go to `Design → Editor`**, then `Vorlagen` in the sidebar.
-2. **Under `Alle Template-Teile`, open `Allgemein`.** You will find **Social-Media-Links** (German) and **Social-Media-Links (English)**. They are independent — editing one does not touch the other.
-3. **Click an icon** and set its URL in the sidebar.
-4. **Add a network** with the **+** at the end of the icon row. About fifty networks are available with ready-made icons, including YouTube, X, Bluesky, Mastodon and Threads.
-
-> **Good to know**
->
-> Facebook, Instagram and LinkedIn use the icons from the project's own design. Any other network you add uses WordPress's standard icon, which will look slightly different. If a network is going to stay, ask the developer to supply the matching icon.
 
 ---
 
@@ -272,7 +259,7 @@ Nothing here is locked, which is exactly why it is worth naming.
 | | |
 |---|---|
 | **Stile** | `Design → Editor → Stile` changes colours, fonts and spacing for the entire site at once. That is the design, and it belongs in the theme. |
-| **Header and Footer template parts** | Editing them here overrides the theme's version, and later design updates will no longer reach your site. The one exception is **Social-Media-Links**, which is meant to be edited. |
+| **Header and Footer template parts** | Editing them here overrides the theme's version, and later design updates will no longer reach your site. |
 | **Templates** | `Design → Editor → Templates` controls the page framework. Choose a template on the page instead. |
 | **The language dropdown** | Covered above — it relabels a page, it does not translate it. |
 
@@ -285,8 +272,7 @@ These cannot be done from the admin interface, and are quick to hand over.
 - A new kind of section, or a change to how an existing one is laid out
 - Colours, fonts, spacing — anything in the design system
 - The hero photography and the audience-tab backgrounds, which are part of the design rather than content
-- An icon for a social network beyond Facebook, Instagram and LinkedIn
-- Wording of the few phrases the theme supplies itself — "Folge uns auf", "Einzelne Abbildungen sind KI-generiert.", the menu button labels
+- Wording of the few phrases the theme supplies itself — "Einzelne Abbildungen sind KI-generiert.", the menu button labels
 - Anything that should look different on mobile than it does now
 
-Each of those ships as a new version of the theme, which is uploaded once under `Design → Themes → Theme hochladen`. Your content, menus and social links are untouched by a theme update.
+Each of those ships as a new version of the theme, which is uploaded once under `Design → Themes → Theme hochladen`. Your content and menus are untouched by a theme update.

@@ -460,16 +460,6 @@
 			"name": "footer",
 			"title": "Footer",
 			"area": "footer"
-		},
-		{
-			"name": "social",
-			"title": "Social-Media-Links",
-			"area": "uncategorized"
-		},
-		{
-			"name": "social-en",
-			"title": "Social-Media-Links (English)",
-			"area": "uncategorized"
 		}
 	],
 	"customTemplates": [

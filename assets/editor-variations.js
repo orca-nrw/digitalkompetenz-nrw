@@ -38,35 +38,3 @@
 		},
 	} );
 } )( window.wp.blocks, window.wp.i18n );
-
-( function ( blocks, element, domReady ) {
-	'use strict';
-
-	var el = element.createElement;
-	var shapes = window.dkThemeSocialIcons || {};
-
-	domReady( function () {
-	Object.keys( shapes ).forEach( function ( service ) {
-		var variations = blocks.getBlockVariations( 'core/social-link' ) || [];
-		var current = variations.filter( function ( variation ) {
-			return variation.name === service;
-		} )[ 0 ];
-
-		if ( ! current ) {
-			return;
-		}
-
-		var shape = shapes[ service ];
-		var icon = el(
-			'svg',
-			{ viewBox: shape.viewBox, width: 24, height: 24, xmlns: 'http://www.w3.org/2000/svg', 'aria-hidden': true, focusable: 'false' },
-			shape.paths.map( function ( path, index ) {
-				return el( 'path', { key: index, d: path.d, fill: path.fill } );
-			} )
-		);
-
-		blocks.unregisterBlockVariation( 'core/social-link', service );
-		blocks.registerBlockVariation( 'core/social-link', Object.assign( {}, current, { icon: icon } ) );
-	} );
-	} );
-} )( window.wp.blocks, window.wp.element, window.wp.domReady );

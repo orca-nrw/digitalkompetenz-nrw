@@ -300,10 +300,6 @@ msgctxt "Pattern title"
 msgid "Footer"
 msgstr ""
 
-#: patterns/footer.php:18
-msgid "Folge uns auf"
-msgstr ""
-
 #: patterns/hero.php
 msgctxt "Pattern title"
 msgid "Hero"
