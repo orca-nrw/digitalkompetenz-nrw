@@ -234,7 +234,7 @@ The site has to meet BITV 2.0. The theme handles the technical side; these four 
 
 ### 1. Do not skip heading levels
 
-Headings form an outline: one **H1** per page (the hero), **H2** for sections, **H3** beneath those. Do not jump from H1 to H3, and do not pick a heading level because of its size — use the `Typografie` settings if you want different sizing.
+Headings form an outline: one **H1** per page (the hero headline), **H2** for the hero lead and for sections, **H3** beneath those. Do not jump from H1 to H3, and do not pick a heading level because of its size — use the `Typografie` settings if you want different sizing.
 
 ### 2. Do not delete the invisible headings
 
