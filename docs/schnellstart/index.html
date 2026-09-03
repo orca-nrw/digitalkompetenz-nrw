@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schnellstart · Digitalkompetenz.nrw</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@700;800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+	--bg: #ffffff;
+	--surface: #eef3f6;
+	--line: #d3dde4;
+	--ink: #333332;
+	--muted: #5f6a72;
+	--accent: #005d9f;
+	--accent-soft: #1ab8ec;
+	--accent-tint: #e3f4fb;
+	--warn: #de3027;
+	--warn-tint: #fdecea;
+}
+* { box-sizing: border-box; }
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--ink);
+	font-family: "Source Sans 3", "Segoe UI", Helvetica, Arial, sans-serif;
+	font-size: 1.0625rem;
+	line-height: 1.55;
+}
+.page { max-width: 46rem; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+h1, h2, h3 { font-family: Barlow, "Helvetica Neue", Arial, sans-serif; line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: 2.5rem; font-weight: 800; letter-spacing: -0.01em; }
+h2 { font-size: 1.5rem; font-weight: 700; }
+h3 { font-size: 1.125rem; font-weight: 700; }
+p { margin: 0; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent-soft); outline-offset: 2px; }
+.eyebrow { font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+header.intro { display: grid; gap: 1rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
+header.intro p { max-width: 36rem; color: var(--muted); font-size: 1.125rem; }
+.mark { display: flex; align-items: center; gap: 0.75rem; }
+.mark svg { width: 34px; height: 40px; flex: none; }
+nav.steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.5rem; padding: 1.5rem 0; }
+nav.steps a { display: grid; gap: 0.25rem; padding: 0.75rem 0.75rem 0.6rem; border-top: 3px solid var(--accent); background: var(--surface); color: var(--ink); text-decoration: none; font-size: 0.9375rem; font-weight: 600; line-height: 1.2; }
+nav.steps a span { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.75rem; color: var(--muted); font-weight: 400; }
+nav.steps a:hover { background: var(--accent-tint); }
+section.step { display: grid; grid-template-columns: 3rem 1fr; gap: 0 1rem; padding: 2.25rem 0; border-bottom: 1px solid var(--line); }
+section.step .num { font-family: Barlow, sans-serif; font-weight: 800; font-size: 2rem; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; padding-top: 0.1rem; }
+section.step .body { display: grid; gap: 1rem; min-width: 0; }
+ol.how { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.5rem; }
+ol.how li::marker { color: var(--muted); font-weight: 600; }
+kbd { font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-size: 0.875em; background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 0.05em 0.4em; white-space: nowrap; }
+code { font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-size: 0.875em; color: var(--accent); }
+figure { margin: 0; display: grid; gap: 0.5rem; }
+figure img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 4px; }
+figure.narrow { max-width: 420px; }
+figcaption { font-size: 0.9375rem; color: var(--muted); }
+.note { display: grid; gap: 0.25rem; padding: 0.85rem 1rem; background: var(--accent-tint); border-left: 3px solid var(--accent-soft); }
+.note.warn { background: var(--warn-tint); border-left-color: var(--warn); }
+.note strong { font-family: Barlow, sans-serif; font-weight: 700; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 1rem; }
+th, td { text-align: left; padding: 0.55rem 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: Barlow, sans-serif; font-weight: 700; font-size: 0.9375rem; background: var(--surface); }
+td:first-child { white-space: nowrap; }
+.anchors { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.anchors code { padding: 0.15em 0.5em; background: var(--surface); border-radius: 3px; color: var(--ink); }
+ul.rules { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.6rem; }
+footer { padding-top: 2rem; color: var(--muted); font-size: 0.9375rem; }
+@media (max-width: 640px) {
+	.page { padding: 2rem 1rem 4rem; }
+	h1 { font-size: 2rem; }
+	nav.steps { grid-template-columns: 1fr 1fr; }
+	section.step { grid-template-columns: 2.25rem 1fr; }
+	section.step .num { font-size: 1.5rem; }
+}
+@media print {
+	nav.steps { display: none; }
+	section.step { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="intro">
+	<div class="mark">
+		<svg viewBox="0 0 62 72" aria-hidden="true"><defs><linearGradient id="g0" x1="0" y1="36" x2="61" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0.3" stop-color="#1AB8EC"/><stop offset="1" stop-color="#005D9F"/></linearGradient><linearGradient id="g1" x1="2" y1="30" x2="34" y2="-2" gradientUnits="userSpaceOnUse"><stop stop-color="#DE3027"/><stop offset="0.5" stop-color="#E6346B"/><stop offset="1" stop-color="#E65A85"/></linearGradient><linearGradient id="g2" x1="34" y1="83" x2="-11" y2="41" gradientUnits="userSpaceOnUse"><stop stop-color="#F9B122"/><stop offset="1" stop-color="#009342"/></linearGradient></defs><path d="M43.7 0H0.3v71.8h43.4c9.8 0 17.8-8 17.8-17.9V17.9C61.5 8 53.5 0 43.7 0Z" fill="url(#g0)"/><path d="M26.2 17.2 17 26.5l9.3 9.4-9.3 9.4 9.2 9.3 18.5-18.7-18.5-18.7Z" fill="#fff"/><path d="M26.3 35.9 17 26.5 43.2 0H0.3v28.5L17 45.3l9.3-9.4Z" fill="url(#g1)"/><path d="M43.2 71.8H0.3V28.5l42.9 43.3Z" fill="url(#g2)"/></svg>
+		<span class="eyebrow">Digitalkompetenz.nrw · Schnellstart für Redaktion</span>
+	</div>
+	<h1>Eine Seite in fünf Schritten</h1>
+	<p>Die Kurzfassung des Redaktionsleitfadens. Einmal von oben nach unten durchgehen – jede weitere Seite funktioniert genauso.</p>
+</header>
+
+<nav class="steps" aria-label="Schritte">
+	<a href="#anlegen"><span>1</span>Seite anlegen</a>
+	<a href="#sektionen"><span>2</span>Sektionen einfügen</a>
+	<a href="#anker"><span>3</span>Anker setzen</a>
+	<a href="#menues"><span>4</span>Menüs füllen</a>
+	<a href="#englisch"><span>5</span>Englisch anlegen</a>
+</nav>
+
+<section class="step" id="anlegen">
+	<div class="num">1</div>
+	<div class="body">
+		<h2>Seite anlegen</h2>
+		<ol class="how">
+			<li><kbd>Seiten → Seite hinzufügen</kbd>.</li>
+			<li>Titel eingeben. Der Titel wird zur Webadresse, also kurz halten.</li>
+			<li>Rechte Seitenleiste, Reiter <kbd>Seite</kbd>, Zeile <kbd>Template</kbd>: <strong>Landingpage (ohne Titel)</strong> wählen, wenn die Seite mit einem Hero beginnt. Sonst die Voreinstellung lassen.</li>
+			<li><kbd>Veröffentlichen</kbd> oben rechts. Danach kann weiter bearbeitet werden.</li>
+		</ol>
+		<figure>
+			<img src="img/01-seiten.png" alt="Die Seitenübersicht in WordPress mit dem Button „Seite hinzufügen“ oben links." width="1600" height="466">
+			<figcaption><kbd>Seiten</kbd> im linken Menü, dann <kbd>Seite hinzufügen</kbd>.</figcaption>
+		</figure>
+		<figure class="narrow">
+			<img src="img/02-template.png" alt="Die rechte Seitenleiste des Editors, Reiter Seite, mit der Zeile Template." width="840" height="1040">
+			<figcaption>Die Zeile <kbd>Template</kbd> in der Seitenleiste. Ein Klick auf den blauen Wert öffnet die Auswahl.</figcaption>
+		</figure>
+	</div>
+</section>
+
+<section class="step" id="sektionen">
+	<div class="num">2</div>
+	<div class="body">
+		<h2>Sektionen einfügen</h2>
+		<ol class="how">
+			<li>Oben links auf <kbd>+</kbd> klicken.</li>
+			<li>Im Reiter <kbd>Blöcke</kbd> zur Gruppe <strong>DK Blöcke</strong> scrollen.</li>
+			<li>Eine Kachel anklicken, zum Beispiel <em>Hero</em>, <em>Teaser-Paar</em> oder <em>Section: FAQ</em>. Die Sektion erscheint an der Cursorposition als normale Blöcke.</li>
+			<li>Text anklicken und überschreiben. Bild anklicken und <kbd>Ersetzen</kbd> wählen. Button anklicken und im Linkfeld das Ziel eintragen.</li>
+			<li>Zum Umsortieren oder Löschen die Listenansicht öffnen (<kbd>≡</kbd> oben links) und dort ziehen oder das Dreipunkt-Menü nutzen.</li>
+		</ol>
+		<figure>
+			<img src="img/03-dk-bloecke.png" alt="Der geöffnete Block-Inserter mit der Gruppe DK Blöcke: Hero, Teaser-Paar, Drei Schritte, Zielgruppen, CTA-Banner und weitere Kacheln." width="1600" height="1894">
+			<figcaption>Die Sektionen des Themes unter <kbd>DK Blöcke</kbd>. Jede Kachel ist eine fertig gestaltete Sektion.</figcaption>
+		</figure>
+		<div class="note">
+			<strong>Zwei Dinge vorab</strong>
+			<p>Den <em>Hero</em> nur einmal pro Seite einfügen, ganz oben. Der KI-Hinweis ganz unten gehört bereits zum Footer und muss nicht eingefügt werden.</p>
+		</div>
+	</div>
+</section>
+
+<section class="step" id="anker">
+	<div class="num">3</div>
+	<div class="body">
+		<h2>Einer Sektion einen Anker geben</h2>
+		<p>Ein Anker ist der Name, zu dem ein Link springt – der Teil hinter dem <code>#</code>.</p>
+		<ol class="how">
+			<li>In der Listenansicht die <strong>Sektion selbst</strong> anklicken, nicht eine Überschrift oder einen Absatz darin. Sektionen heißen dort <em>Gruppe</em>.</li>
+			<li>Rechte Seitenleiste, Reiter <kbd>Block</kbd>, ganz unten <kbd>Erweitert</kbd> aufklappen.</li>
+			<li>Den Namen in <kbd>HTML-Anker</kbd> eintragen: Kleinbuchstaben, keine Leerzeichen, kein <code>#</code>. Beispiel: <code>kontakt</code>.</li>
+			<li>Der Link dorthin ist die Seitenadresse plus Anker: <code>https://digitalkompetenz.nrw/#kontakt</code>.</li>
+		</ol>
+		<figure>
+			<img src="img/04-anker.png" alt="Der Editor mit geöffneter Listenansicht links, einer ausgewählten Gruppe mit dem Anker ueber-das-projekt und dem aufgeklappten Bereich Erweitert mit dem Feld HTML-Anker rechts." width="1600" height="1000">
+			<figcaption>Links die Listenansicht mit der ausgewählten Gruppe, rechts unter <kbd>Erweitert</kbd> das Feld <kbd>HTML-Anker</kbd>. Der gesetzte Anker erscheint auch als Kennzeichen in der Liste.</figcaption>
+		</figure>
+		<h3>Diese Anker gibt es bereits</h3>
+		<div class="anchors">
+			<code>#kompetenz-check</code><code>#weiterbildungsangebote</code><code>#ueber-das-projekt</code><code>#features</code><code>#faq</code>
+		</div>
+	</div>
+</section>
+
+<section class="step" id="menues">
+	<div class="num">4</div>
+	<div class="body">
+		<h2>Header- und Footer-Menü füllen</h2>
+		<p>Menüs werden nicht auf der Seite bearbeitet, sondern unter <kbd>Design → Menüs</kbd>.</p>
+		<ol class="how">
+			<li><kbd>erstelle ein neues Menü</kbd>, beliebigen Namen vergeben, <kbd>Menü erstellen</kbd>.</li>
+			<li>Links Einträge hinzufügen: <kbd>Seiten</kbd> für eine Seite, <kbd>Individuelle Links</kbd> für einen Anker.</li>
+			<li>Unter <kbd>Menüposition</kbd> ankreuzen, wo das Menü erscheint, dann <kbd>Menü speichern</kbd>.</li>
+		</ol>
+		<figure>
+			<img src="img/06-menues.png" alt="Die Menü-Verwaltung: links die Box Menüeinträge hinzufügen mit Seiten und Individuelle Links, rechts die Menü-Struktur mit drei Einträgen und darunter die Menü-Einstellungen." width="1600" height="1143">
+			<figcaption><kbd>Design → Menüs</kbd>: links die Quellen für Einträge, rechts das Menü und darunter die Position.</figcaption>
+		</figure>
+		<figure>
+			<img src="img/06-menueposition.png" alt="Die Menü-Einstellungen mit den vier Menüpositionen Hauptnavigation Deutsch, Hauptnavigation English, Footer Deutsch und Footer English." width="1832" height="400">
+			<figcaption>Die vier Menüpositionen. Ein Menü pro Position, vier Menüs insgesamt.</figcaption>
+		</figure>
+		<div class="table-wrap">
+		<table>
+			<thead><tr><th>Menüposition</th><th>Erscheint in</th></tr></thead>
+			<tbody>
+				<tr><td><code>Hauptnavigation Deutsch</code></td><td>Header der deutschen Seiten</td></tr>
+				<tr><td><code>Hauptnavigation English</code></td><td>Header der englischen Seiten</td></tr>
+				<tr><td><code>Footer Deutsch</code></td><td>Footer der deutschen Seiten</td></tr>
+				<tr><td><code>Footer English</code></td><td>Footer der englischen Seiten</td></tr>
+			</tbody>
+		</table>
+		</div>
+		<div class="note warn">
+			<strong>Anker-Links im Menü brauchen die volle Adresse</strong>
+			<p><code>https://digitalkompetenz.nrw/#ueber-das-projekt</code> eintragen, niemals nur <code>#ueber-das-projekt</code>. Die Kurzform funktioniert nur, solange der Besucher schon auf der Startseite ist.</p>
+		</div>
+		<p>Fehlt links die Box <kbd>Individuelle Links</kbd>, oben rechts unter <kbd>Ansicht anpassen</kbd> einschalten.</p>
+	</div>
+</section>
+
+<section class="step" id="englisch">
+	<div class="num">5</div>
+	<div class="body">
+		<h2>Die englische Version anlegen</h2>
+		<ol class="how">
+			<li>Die deutsche Seite öffnen.</li>
+			<li>Rechte Seitenleiste, Bereich <kbd>Sprachen</kbd>, unter <kbd>Übersetzungen</kbd> auf das <kbd>+</kbd> neben der englischen Flagge klicken. Ein Stift statt des Plus bedeutet: Die Übersetzung existiert schon.</li>
+			<li>Die deutschen Blöcke übernehmen: auf der deutschen Seite <kbd>Optionen (⋮) → Alle Blöcke kopieren</kbd>, auf der englischen Seite einfügen und an Ort und Stelle übersetzen.</li>
+		</ol>
+		<figure class="narrow">
+			<img src="img/05-sprachen.png" alt="Der Bereich Sprachen in der Seitenleiste: Sprache Deutsch, darunter Übersetzungen mit einem Plus neben der englischen Flagge." width="840" height="520">
+			<figcaption>Das <kbd>+</kbd> neben der englischen Flagge legt die englische Seite an.</figcaption>
+		</figure>
+		<div class="note warn">
+			<strong>Das Dropdown „Sprache“ auf der deutschen Seite nicht umstellen</strong>
+			<p>Es kennzeichnet die Seite als englisch, übersetzt aber nichts. Die deutsche Version wäre danach von der Website verschwunden.</p>
+		</div>
+	</div>
+</section>
+
+<section class="step" id="regeln">
+	<div class="num" aria-hidden="true"></div>
+	<div class="body">
+		<h2>Drei Regeln für die Barrierefreiheit</h2>
+		<ul class="rules">
+			<li>Eine H1 pro Seite, die Hero-Überschrift. Sektionen verwenden H2, deren Unterpunkte H3. Keine Ebene überspringen.</li>
+			<li>Manche Sektionen enthalten eine Überschrift, die auf dem Bildschirm unsichtbar ist, aber von Screenreadern vorgelesen wird. Stehen lassen.</li>
+			<li>Link- und Buttontexte sagen, wohin sie führen. „Mehr über das Projekt“ ist gut, „Hier klicken“ nicht.</li>
+		</ul>
+	</div>
+</section>
+
+<footer>
+	<p>Der vollständige Redaktionsleitfaden behandelt Logos, die Sektionen FAQ und Features, Bildformate und was besser unangetastet bleibt.</p>
+</footer>
+</div>
+</body>
+</html>
