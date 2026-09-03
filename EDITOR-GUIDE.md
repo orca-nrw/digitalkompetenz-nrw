@@ -22,7 +22,7 @@ WordPress menu labels are quoted in German, as they appear on screen.
 
 ## What you can change
 
-The theme is built so that content is yours and design is fixed. Nothing marked *editor* below requires a developer.
+The theme is built so that content is yours and design is fixed. Nothing marked *editor* below requires a developer. In a hurry? The [quick start](QUICKSTART.md) walks through one page in five steps.
 
 | Thing | Where | Who |
 |---|---|---|
