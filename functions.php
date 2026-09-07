@@ -24,6 +24,15 @@ function dk_theme_setup() {
 }
 add_action( 'after_setup_theme', 'dk_theme_setup' );
 
+function dk_theme_add_favicon() {
+	echo '<link rel="icon" type="image/x-icon" href="' . esc_url( get_theme_file_uri( 'favicon.ico' ) ) . '">' . "\n";
+	echo '<link rel="icon" type="image/png" sizes="32x32" href="' . esc_url( get_theme_file_uri( 'favicon-32x32.png' ) ) . '">' . "\n";
+	echo '<link rel="icon" type="image/png" sizes="16x16" href="' . esc_url( get_theme_file_uri( 'favicon-16x16.png' ) ) . '">' . "\n";
+	echo '<link rel="apple-touch-icon" href="' . esc_url( get_theme_file_uri( 'apple-touch-icon.png' ) ) . '">' . "\n";
+	echo '<link rel="manifest" href="' . esc_url( get_theme_file_uri( 'site.webmanifest' ) ) . '">' . "\n";
+}
+add_action( 'wp_head', 'dk_theme_add_favicon' );
+
 function dk_theme_register_pattern_category() {
 	register_block_pattern_category(
 		'dk-sections',
