@@ -491,3 +491,17 @@ function dk_theme_hide_comments_admin_menu() {
 	remove_menu_page( 'edit-comments.php' );
 }
 add_action( 'admin_menu', 'dk_theme_hide_comments_admin_menu' );
+
+add_action( 'phpmailer_init', 'send_smtp_email' );
+function send_smtp_email( $phpmailer ) {
+	$phpmailer->isSMTP();
+	$phpmailer->Host       = SMTP_HOST;
+	$phpmailer->SMTPAuth   = SMTP_AUTH;
+	$phpmailer->Port       = SMTP_PORT;
+	$phpmailer->Username   = SMTP_USER;
+	$phpmailer->Password   = SMTP_PASSWORD;
+	$phpmailer->SMTPSecure = SMTP_SECURE;
+	$phpmailer->From       = SMTP_FROM;
+	$phpmailer->FromName   = SMTP_FROM_NAME;
+}
+
